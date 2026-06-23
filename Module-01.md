@@ -116,7 +116,7 @@ Machine Learning, Deep Learning, Neural Network, Large Language Model (LLM), Gen
 | Every connection arrow has a label? | 
 | Every node has a personal definition in your own words? | 
 | Every node has at least one concrete example? | 
-| One connection I am most uncertain about (write it here to discuss): |
+| One connection I am most uncertain about (write it here to discuss): The relationship from LLM to Foundational Models and which comes first since they seem highly correlated.|
 
 ## Notes from Task 3: Structured LLM Exploration — Five-Prompt Protocol [45 min]
 
