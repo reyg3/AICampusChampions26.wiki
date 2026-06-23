@@ -86,18 +86,11 @@ Answer: I suppose "Interaction" with a lean towards "Philosophy of understanding
 
 | Source & page | Claim made by the authors | Evidence or support cited | Questions it raises for my work |
 | :-- | :-- | :-- | :-- |
-|Bommasani pg 3| foundation models have the potential to accentuate harms,
-and their characteristics are in general poorly understood.| Bender et al. 2021| Accuracy in results and how much human oversight will be required and if it will be apparent|
-|Bommasani pg 5| We are also beginning to see a homogenization across research communities| Devlin et al. 2019;
-Radford et al. 2019; Raffel et al. 2019| I see this as a pro and con. While it's great to have consistency across fields, we multiply foundational model failures at the same scale.|
-|Bommasani pg 10| (foundation) models are very much research prototypes that are poorly
-understood. -- when models are "safe" to release| "ethos of science" Merton
-1979| Do guardrails delay model development? Would human hesitation and the lack of understanding of model's results delay innovation?|
-|Bommasani pg 15| humans are known to operate intuitively
-even in the most mathematical of domains| Lakoff and Núñez 2000| Do human inconsistencies produce faulty models? Will bias in my understanding of work topics and technology produce ML models with limited capabilities?|
-|Bommasani pg 17| broader evaluation design to
-provide richer context beyond measures of accuracy (e.g., robustness (§4.8: robustness), fairness
-(§5.1: fairness)| 4.4 Evaluation| Who judges the results for "fairness" and how do you perform that in an unbiased manner?|
+|Bommasani pg 3| foundation models have the potential to accentuate harms, and their characteristics are in general poorly understood.| Bender et al. 2021| Accuracy in results and how much human oversight will be required and if it will be apparent|
+|Bommasani pg 5| We are also beginning to see a homogenization across research communities| Devlin et al. 2019; Radford et al. 2019; Raffel et al. 2019| I see this as a pro and con. While it's great to have consistency across fields, we multiply foundational model failures at the same scale.|
+|Bommasani pg 10| (foundation) models are very much research prototypes that are poorly understood. -- when models are "safe" to release| "ethos of science" Merton 1979| Do guardrails delay model development? Would human hesitation and the lack of understanding of model's results delay innovation?|
+|Bommasani pg 15| humans are known to operate intuitively even in the most mathematical of domains| Lakoff and Núñez 2000| Do human inconsistencies produce faulty models? Will bias in my understanding of work topics and technology produce ML models with limited capabilities?|
+|Bommasani pg 17| broader evaluation design to provide richer context beyond measures of accuracy (e.g., robustness (§4.8: robustness), fairness (§5.1: fairness)| 4.4 Evaluation| Who judges the results for "fairness" and how do you perform that in an unbiased manner?|
 |AI Index Ch 4| AI Skills Penetration section shows increases| LinkedIn members| What would these numbers look like for China?|
 |AI Index Ch 4| Productivity Trends: AI-exposed workers maintained higher efficiency even during AI outages| Figure 4.4.8| What is AI "infusing" for productivity to remain higher when AI is not in use or available?|
 |AI Index Ch 7| Foundational understanding of AI, how it works, how to use it, and the risk of usage| Figure 7.1.1| What fundamentals can I incorporate in student worker day to day activities?|
