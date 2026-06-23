@@ -35,7 +35,7 @@ Answer: I suppose "Interaction" with a lean towards "Philosophy of understanding
 **Key terms -- write your own definition after reading:**
 | Term | Your definition (in your own words) |
 | :-- | :-- |
-| **Foundational model**  | |
+| **Foundational model**  | A base model trained on a wide set of data that will later be used to serve as a foundation to refined or fine-tuned models. |
 | **Fine-tuning** | |
 | **In-context learning** | | 
 | **Emergence** | | 
