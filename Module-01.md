@@ -157,7 +157,7 @@ in your Observation column.
 | PROMPT A: |
 | :-- |
 | What assumption about AI did this module confirm, challenge, or complicate? Describe the assumption and what changed. (Sentence starter: 'Before this module, I assumed AI... After reading/exploring, I now understand...') |
-| Response: |
+| Response: Before this module, I had a foundational understanding of AI and it's variants. That foundation was challenged when learning more in depth about the origins and naming conventions of the components of AI such as LLM, NLP, ML, and others. Understanding how ML helped shape what some foundational models are and the Deep Learning and Neural Network derivatives was interesting to have put into perspective.|
 
 | PROMPT B: |
 | :-- |
