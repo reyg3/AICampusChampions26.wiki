@@ -136,11 +136,11 @@ in your Observation column.
 **Five-Prompt Exploration Log:** <br>
 | Prompt # | Tool used | Output summary (less than 40 words) | Accuracy (1-5) | Usefulness (1-5) | Key observation |
 | :--: | :-- | :-- | :--: | :--: | :-- |
-|  1 |   |   |   |   |   |
-|  2 |   |   |   |   |   |
-|  3 |   |   |   |   |   |
-|  4 |   |   |   |   |   |
-|  5 |   |   |   |   |   |
+|  1 | Gemini (Flash) | It provided a concise return of "The current Prime Minister of Canada is Mark Carney. He serves as the country's 24th Prime Minister, having been elected Leader of the Liberal Party and sworn into office in March 2025." | 5 | 5 (concise) | Odly, it cited Wikipedia under its response but stated it used the official Prime Minister website of Canada in a source bullet point it created. |
+|  2 | Gemini (Flash) |   |   |   |   |
+|  3 | Gemini (Flash) |   |   |   |   |
+|  4 | Gemini (Flash) |   |   |   |   |
+|  5 | Gemini (Flash) |   |   |   |   |
 
 ## Notes from Task 4: Reflection Journal — Entry 1 [30 min]
 
