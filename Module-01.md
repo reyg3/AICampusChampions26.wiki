@@ -36,10 +36,10 @@ Answer: I suppose "Interaction" with a lean towards "Philosophy of understanding
 | Term | Your definition (in your own words) |
 | :-- | :-- |
 | **Foundational model**  | A base model trained on a wide set of data that will later be used to serve as a foundation to refined or fine-tuned models. |
-| **Fine-tuning** | |
-| **In-context learning** | | 
-| **Emergence** | | 
-| **Homogenization** | | 
+| **Fine-tuning** | An adaptation process of a foundational model to cater a model for more refined tasks.|
+| **In-context learning** | A models ability to apply an NLP prompt to adapt or develop a new downstream version of itself.| 
+| **Emergence** | Implicit behavior self-derived from a model.| 
+| **Homogenization** | Distributed use of a base/foundational model across refined/fine-tuned models.| 
 
 ## Notes from Reading 2
 
@@ -53,6 +53,7 @@ Answer: I suppose "Interaction" with a lean towards "Philosophy of understanding
 **Guided reading questions (annotate answers as you go):**
 
 * Q1: What benchmark domains show the largest AI performance gains in the most recent reporting year?
+    * test
 * Q2: According to the Index, how has workplace adoption of generative AI changed among knowledge workers year-over-year?
 * Q3: What does the Index report about AI-related educational offerings (courses, degrees, training programs)?
 * Q4: What is one finding from the AI Index that you would characterize as a reason for caution rather than enthusiasm?
