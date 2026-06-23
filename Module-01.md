@@ -86,14 +86,14 @@ Answer: I suppose "Interaction" with a lean towards "Philosophy of understanding
 
 | Source & page | Claim made by the authors | Evidence or support cited | Questions it raises for my work |
 | :-- | :-- | :-- | :-- |
-|Bommasani pg. 3| test| test|
-| <br> | | |
-| <br> | | |
-| <br> | | |
-| <br> | | |
-| <br> | | |
-| <br> | | |
-| <br> | | |
+|Bommasani pg. 3| test| test| test|
+| <br> | | | |
+| <br> | | | |
+| <br> | | | |
+| <br> | | | |
+| <br> | | | |
+| <br> | | | |
+| <br> | | | |
 
 
 ### Notes from Task 2: Personal Concept Map Construction [45 min]
