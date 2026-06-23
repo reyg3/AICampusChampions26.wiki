@@ -53,19 +53,22 @@ Answer: I suppose "Interaction" with a lean towards "Philosophy of understanding
 **Guided reading questions (annotate answers as you go):**
 
 * Q1: What benchmark domains show the largest AI performance gains in the most recent reporting year?
-    * test
+    * Answer: MMMU, GPQA, and SWE-bench saw score increases of 18.8%, 48.9%, and 67.3% respectively. In addition, video generation and language model agents outperformed humans in programming tasks.
 * Q2: According to the Index, how has workplace adoption of generative AI changed among knowledge workers year-over-year?
+    * Answer: It has broadly increased year-over-year across knowledge workers with marketing roles and tasks increasing 27%.
 * Q3: What does the Index report about AI-related educational offerings (courses, degrees, training programs)?
+    * Answer: They are broadly increasing globally with many countries funding and creating new AI education initiative. In the US, there is a push to include foundational computer science and AI coursework in K-12 schools which is up 35% from the previous report. Post secondary degree programs for master's AI degrees has doubled from the previous report.
 * Q4: What is one finding from the AI Index that you would characterize as a reason for caution rather than enthusiasm?
+    * Answer: The environmental impact this will continue to have with the increase in adoption rates year-over-year. In addition, what I call "blind adoption" of AI in industry is concerning because of the novel nature of AI across many fields with very little training or understanding.
 
 **Key terms -- write your own definition after reading:**
 | Term | Your definition (in your own words) |
 | :-- | :-- |
-| **Benchmark** | |
-| **Frontier model** | |
-| **Reasoning benchmark (e.g., MMLU. GPQA)** | |
-| **AI adoption rate** | |
-| **Compute scaling** | |
+| **Benchmark** | A standard by which many things are tested against.|
+| **Frontier model** | Most capable and advanced model.|
+| **Reasoning benchmark (e.g., MMLU. GPQA)** | A standardized benchmark to measure a model's ability to reason through complex problems such as the graduate-level science questions or mathematics.|
+| **AI adoption rate** | A measurement of AI adoption across industries.|
+| **Compute scaling** | The process by which more computational resources become available for model utilization.|
 
 
 ## Notes from Task 1: Guided Reading with Active Annotation [60 min]
