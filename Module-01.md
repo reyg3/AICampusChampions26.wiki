@@ -14,22 +14,22 @@
 
 Q1: How do Bommasani et al. define a 'foundation model'? What two properties (training approach + adaptation range) are central to the definition?
 
-Answer: 
+Answer: Foundation models are models trained on a wide set of data that can later be adapted and refined to narrow their scope. They serve as the base models that are later fine-tuned.
 
 
 Q2: What does the paper mean by 'emergence,' and why does this property make foundation models difficult to predict even for their creators?
 
-Answer: 
+Answer: Emergence is the result of implicit, not explicit, byproducts of training. This is not constructed by model designers, it is derived from training. This introduces a level of complexity because of the implicit nature of the model training and lack of a blueprint for the models capabilities and actions.
 
 
 Q3: The authors identify 'homogenization' as a double-edged property. What are the opportunity and the risk they associate with it?
 
-Answer: 
+Answer: Homogenization is similar to the polymorphic nature of object oriented programming languages. A build once, use many methodology. Foundation models serve as the base for more refined and fine-tuned models. The opportunity is the ability to inherit improvements to the foundational model within fine-tuned models. This also imposes a level of risk when breaking or improper changes are introduced into the foundational model which are then propagated downstream.
 
 
 Q4: Which example capability mentioned in Section 2 is most directly relevant to work in your professional domain? Why?
 
-Answer: 
+Answer: I suppose "Interaction" with a lean towards "Philosophy of understanding." I lead with interaction since my role is responsible for incorporating technology into new and existing research. My team and I make technology solutions like AI and ML accessible to those who don't have a computer science or computer engineering background. Philosophy of understanding is a close second since some of our solutions are derived from training AI/ML models. It's important for us to understand how some of these results are derived with some level of consistency.
  
 
 **Key terms -- write your own definition after reading:**
