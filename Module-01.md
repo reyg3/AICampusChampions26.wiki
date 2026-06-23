@@ -140,7 +140,7 @@ in your Observation column.
 |  2 | Gemini (Flash) |  |  |  |  |
 |  3 | Gemini (Flash) | Output was very specific and broke the process down using the order of operations. It provided a second method using algebraic decomposition that produced the same result. | 5 | 5 (explained the order of operations) | It provided an explanation for each step and even produced Python code to derive the same result |
 |  4 | Gemini (Flash) | It produced a very interesting response. It says to imagine being able to consume every book and script ever written, and every conversation ever written. That person would be very good at understanding human language patterns. It then used a smartphone autocomplete analogy when typing to provide a real world example which was excellent. | 5 | 5 (very good description) | I like how it went further and explained how it learns via "training" |
-|  5 | Gemini (Flash) |   |   |   |   |
+|  5 | Gemini (Flash) | This was interesting. It chose to discuss Agentjacking which is embedding malicious content using coding agents via markdown files, discussions around global AI policies, and the market shift of ChatGPT shares dropping below 50% | 5 | 4 (some references older than 14 days) | The sources used are not familiar to me |
 
 ## Notes from Task 4: Reflection Journal — Entry 1 [30 min]
 
