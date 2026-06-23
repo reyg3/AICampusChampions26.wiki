@@ -136,10 +136,10 @@ in your Observation column.
 **Five-Prompt Exploration Log:** <br>
 | Prompt # | Tool used | Output summary (less than 40 words) | Accuracy (1-5) | Usefulness (1-5) | Key observation |
 | :--: | :-- | :-- | :--: | :--: | :-- |
-|  1 | Gemini (Flash) | It provided a concise return of "The current Prime Minister of Canada is Mark Carney. He serves as the country's 24th Prime Minister, having been elected Leader of the Liberal Party and sworn into office in March 2025." | 5 | 5 (concise) | Odly, it cited Wikipedia under its response but stated it used the official Prime Minister website of Canada in a source bullet point it created. |
-|  2 | Gemini (Flash) |   |   |   |   |
-|  3 | Gemini (Flash) |   |   |   |   |
-|  4 | Gemini (Flash) |   |   |   |   |
+|  1 | Gemini (Flash) | It provided a concise return of "The current Prime Minister of Canada is Mark Carney. He serves as the country's 24th Prime Minister, having been elected Leader of the Liberal Party and sworn into office in March 2025." | 5 | 5 (concise) | Oddly, it cited Wikipedia under its response but stated it used the official Prime Minister website of Canada in a source bullet point it created. |
+|  2 | Gemini (Flash) |  |  |  |  |
+|  3 | Gemini (Flash) | Output was very specific and broke the process down using the order of operations. It provided a second method using algebraic decomposition that produced the same result. | 5 | 5 (explained the order of operations) | It provided an explanation for each step and even produced Python code to derive the same result |
+|  4 | Gemini (Flash) | It produced a very interesting response. It says to imagine being able to consume every book and script ever written, and every conversation ever written. That person would be very good at understanding human language patterns. It then used a smartphone autocomplete analogy when typing to provide a real world example which was excellent. | 5 | 5 (very good description) | I like how it went further and explained how it learns via "training" |
 |  5 | Gemini (Flash) |   |   |   |   |
 
 ## Notes from Task 4: Reflection Journal — Entry 1 [30 min]
