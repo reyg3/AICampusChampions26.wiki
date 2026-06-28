@@ -162,7 +162,7 @@ in your Observation column.
 | PROMPT B: |
 | :-- |
 | What one aspect of how LLMs work technically surprised you most — and why does it matter for your professional context? (Sentence starter: 'I was surprised to learn that LLMs... This matters for my work because...') |
-| Response:  |
+| Response: I'm not sure one particular aspect of LLMs surprised me. I think what most people are surprised by is the way they function. Most people don't realize that LLMs are mostly word prediction models to return a natural flow of conversation in regards to the topic or question that was queried.  |
 
 | PROMPT C: |
 | :-- |
