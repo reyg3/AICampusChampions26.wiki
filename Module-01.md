@@ -162,12 +162,12 @@ in your Observation column.
 | PROMPT B: |
 | :-- |
 | What one aspect of how LLMs work technically surprised you most — and why does it matter for your professional context? (Sentence starter: 'I was surprised to learn that LLMs... This matters for my work because...') |
-| Response: I'm not sure one particular aspect of LLMs surprised me. I think what most people are surprised by is the way they function. Most people don't realize that LLMs are mostly word prediction models to return a natural flow of conversation in regards to the topic or question that was queried.  |
+| Response: I'm not sure one particular aspect of LLMs surprised me. I think what most people are surprised by is the way they function. Most people don't realize that LLMs are mostly word prediction models to return a natural flow of conversation in regards to the topic or question that was queried. I don't think my context or perspective has changed or at least it isn't apparent to me. |
 
 | PROMPT C: |
 | :-- |
 |  Name one specific recurring task in your role that you now think could be affected by current AI. Be concrete: name the task, identify the AI mechanism, and describe one realistic impact scenario — positive or cautionary. (Sentence starter: 'One task I perform regularly is [specific task]. Based on what I learned, [specific AI mechanism] could [specific impact]...') |
-| Response: |
+| Response: There are a number of tasks that I perform regularly where AI could aid. My role as a technology director with a focus on R&D is heavy on technical intricacies from programming languages, hardware/component building, and student code reviews just to name a few. Having infrastructure available to my team and I makes using AI more accessible and enables the custom development of tools to aid our research work and day-to-day activities. Based on what I learned, Machine Learning could be used to help derive better probabilities for a number of our research project. Everything from flood predictions using historic and real-time data, to the probability of natural wildfires occurring in a given geographic region. Another thing that comes to mind as a reoccurring task is the ingestion of research publications and news articles related to technology. I have to find time to keep up to date on technology and using and LLM I can aggregate information from many different sources and consume it all from a single platform. I've started working on this using models available within Ollama that will build me a CLI based system to display article summaries and links for me to find out more information. |
 
 ***
 
