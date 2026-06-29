@@ -72,9 +72,21 @@ into the 'helps' category?
 
 **Guided reading questions (annotate answers as you go):** <br>
 * **Q1:** How does Ji et al. formally define hallucination in NLG? What is the relationship between 'faithfulness' and 'factuality' in their framework?
+
+    * Answer: Hallucination is a nonsensical and untrue generated response not related or true to the source content. Faithfulness is the models ability to stay consistent and true to the provided source content. Factuality is the models ability to produce quality responses based on factual knowledge. 
+
 *  **Q2:** What is the difference between intrinsic and extrinsic hallucination? Give one example of each that could occur in an academic professional document.
+
+    * Answer: Intrinsic hallucination directly contradicts the the provided source content. An example of intrinsic hallucination is a report on the percentage of a crop decimated by an invasive species being reported at 75% and the model output states a 75% eradication of the invasive species. Extrinsic is a hallucination derived from model output that that can't be verified from the provided source content. An example of extrinsic is a detail not found in a research paper that is too difficult or buried to identify.
+
 * **Q3:** The paper identifies several causes of hallucination in the training process. Which cause do you think is hardest to mitigate through prompt engineering alone?
+
+    * Answer: Parametric knowledge bias is likely the most difficult to mitigate. Models tend to favor their internal weights they're designed to use versus the source content provided by users.
+
 * **Q4:** Based on the taxonomy in Section 2, what type of hallucination would you most need to guard against in the professional tasks you identified in your Module 1 reflection?
+
+    * Answer: 
+
 
 **Key terms — write your own definition after reading:**
 | Term | Your definition (in your own words) |
