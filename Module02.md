@@ -38,7 +38,7 @@ into the 'helps' category?
     substitute back into equation: 5 * 2 - 3 <br /><br />
     step 2: 5 * 2 = 10 <br /><br />
     substitute back into equation: 10 - 3 <br /><br />
-    step 3: 10 - 3 = 7
+    step 3: 10 - 3 = 7<br /><br />
 
 * **Q2:** Wei et al. report that CoT benefits are 'emergent' — they appear only in sufficiently large models. What does this imply for practitioners using smaller or older LLMs?
 
