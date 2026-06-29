@@ -91,11 +91,11 @@ into the 'helps' category?
 **Key terms — write your own definition after reading:**
 | Term | Your definition (in your own words) |
 | :-- | :-- |
-| **Hallucinations (NLG)** | |
-| **Intrinsic hallucination** | |
-| **Extrinsic hallucination** |  |
-| **Faithfulness** | |
-| **Factually grounding** | |
+| **Hallucinations (NLG)** | Model returns that appear to be fluent but contain nonsensical or unfaithful data. |
+| **Intrinsic hallucination** | Output that directly contradicts information provided in the source content. |
+| **Extrinsic hallucination** | Incorrect output that can't be verified from the source content. |
+| **Faithfulness** | How consistent and truthful the model stays to the provided source content. |
+| **Factually grounding** | How accurate model output is with world factual knowledge. |
 
 
 
