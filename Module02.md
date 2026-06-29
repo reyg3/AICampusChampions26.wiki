@@ -55,11 +55,11 @@ into the 'helps' category?
 **Key terms — write your own definition after reading:**<br>
 | Term | Your definition (in your own words) |
 | :-- | :-- |
-| **Chain-of-thought prompting** | |
-| **Zero-shot prompting** | |
-| **Few-shot prompting** | |
-| **Reasoning chain** | |
-| **Emergent ability** | | 
+| **Chain-of-thought prompting** | A procedural process to working through a problem by using intermediate reasoning steps similar to human thought. |
+| **Zero-shot prompting** | A single prompt with no additional context, examples, or reasoning. |
+| **Few-shot prompting** | A methodical step in the CoT process that provides examples of reasoning and logic to be used to derive the output. |
+| **Reasoning chain** | Step by step process of reasoning. |
+| **Emergent ability** | An ability found in larger models of ~100billion or greater that has increased model performance and logic. | 
 
 ### Reading 2: [Survey of Hallucination in Natural Language Generation](https://dl.acm.org/doi/full/10.1145/3571730) (Ji et al., 2023)
 
