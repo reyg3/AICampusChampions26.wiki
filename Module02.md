@@ -42,15 +42,15 @@ into the 'helps' category?
 
 * **Q2:** Wei et al. report that CoT benefits are 'emergent' — they appear only in sufficiently large models. What does this imply for practitioners using smaller or older LLMs?
 
-    * Answer: test
+    * Answer: This 'emergent ability' of model scale is shown to appear at ~100 billion parameters. Smaller models typically produce fluent text with illogical thought processes. Incorporating CoT benefits in smaller models typically show performance degradation and lower accuracy.
 
 * **Q3:** The paper tests CoT on arithmetic, symbolic reasoning, and commonsense reasoning tasks. Which of these task types is most analogous to tasks you perform professionally?
 
-    * Answer: test
+    * Answer: I'd have to say all of them. We're starting to incorporate Machine Learning more into our research and we'll be deriving solutions that aim to determine flood risk, fire risk, and sensor health across large sensor networks. We may also incorporate an NLP component to allow our stakeholders to engage with the results of the models to help them understand why and how certain values were derived.
 
 * **Q4:** What is the key limitation of the few-shot CoT approach identified by the authors? Does this concern apply to your planned Task 2 use case?
 
-    * Answer: test
+    * Answer: A few limitations are the dependency on model scale since CoT is all emergent in ~100billion parameter models or larger and counterproductive in smaller models due to illogical CoT, high computational and serving cost requiring large enough resources to run, and there is no guarantee of logical correctness.
 
 **Key terms — write your own definition after reading:**<br>
 | Term | Your definition (in your own words) |
