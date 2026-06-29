@@ -50,7 +50,7 @@ into the 'helps' category?
 
 * **Q4:** What is the key limitation of the few-shot CoT approach identified by the authors? Does this concern apply to your planned Task 2 use case?
 
-    * Answer: A few limitations are the dependency on model scale since CoT is all emergent in ~100billion parameter models or larger and counterproductive in smaller models due to illogical CoT, high computational and serving cost requiring large enough resources to run, and there is no guarantee of logical correctness.
+    * Answer: A few limitations are the dependency on model scale since CoT is all emergent in ~100billion parameter models or larger and counterproductive in smaller models due to illogical CoT, high computational and serving cost requiring large enough resources to run, and there is no guarantee of logical correctness. I believe limitations of CoT do concern my planned 2 task since i would need to rely on a large scale model to derive and perform digitization steps of historic data which must be accurate.
 
 **Key terms — write your own definition after reading:**<br>
 | Term | Your definition (in your own words) |
@@ -85,7 +85,7 @@ into the 'helps' category?
 
 * **Q4:** Based on the taxonomy in Section 2, what type of hallucination would you most need to guard against in the professional tasks you identified in your Module 1 reflection?
 
-    * Answer: 
+    * Answer: I believe I would need to guard against intrinsic hallucinations. The model might not perform the tasks necessary to digitize written records accurately. Extrinsic hallucinations I can guard against through the process of visually verifying the results. While this would be costly in terms of time, this is a mitigation step available.
 
 
 **Key terms — write your own definition after reading:**
