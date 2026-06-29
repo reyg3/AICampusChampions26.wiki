@@ -33,11 +33,11 @@ into the 'helps' category?
 **Guided reading questions (annotate answers as you go):** <br>
 * **Q1:** What exactly is added to a prompt to make it a 'chain-of-thought' prompt? Reproduce the structure from Figure 1 in your own words.
 
-    * Answer: What is added is a series of reasoning steps to break the problem/prompt down into smaller logical steps. Think of these steps as the steps you would take to solve an algebraic problem. This CoT process is referred to as triples which include input, chain-of-thought reasoning, and output which is derived from the reasoning steps. A simple example to recreate Figure 1 is the problem 5 * 2 - (3 / 1) <br />
-    step 1: 3 / 1 = 3 <br />
-    substitute back into equation: 5 * 2 - 3 <br />
-    step 2: 5 * 2 = 10 <br />
-    substitute back into equation: 10 - 3 <br />
+    * Answer: What is added is a series of reasoning steps to break the problem/prompt down into smaller logical steps. Think of these steps as the steps you would take to solve an algebraic problem. This CoT process is referred to as triples which include input, chain-of-thought reasoning, and output which is derived from the reasoning steps. A simple example to recreate Figure 1 is the problem 5 * 2 - (3 / 1) <br /><br />
+    step 1: 3 / 1 = 3 <br /><br />
+    substitute back into equation: 5 * 2 - 3 <br /><br />
+    step 2: 5 * 2 = 10 <br /><br />
+    substitute back into equation: 10 - 3 <br /><br />
     step 3: 10 - 3 = 7
 
 * **Q2:** Wei et al. report that CoT benefits are 'emergent' — they appear only in sufficiently large models. What does this imply for practitioners using smaller or older LLMs?
