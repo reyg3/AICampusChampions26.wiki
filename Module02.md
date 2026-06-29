@@ -33,11 +33,19 @@ into the 'helps' category?
 **Guided reading questions (annotate answers as you go):** <br>
 * **Q1:** What exactly is added to a prompt to make it a 'chain-of-thought' prompt? Reproduce the structure from Figure 1 in your own words.
 
-Answer: test
+    * Answer: test
 
 * **Q2:** Wei et al. report that CoT benefits are 'emergent' — they appear only in sufficiently large models. What does this imply for practitioners using smaller or older LLMs?
+
+    * Answer: test
+
 * **Q3:** The paper tests CoT on arithmetic, symbolic reasoning, and commonsense reasoning tasks. Which of these task types is most analogous to tasks you perform professionally?
-* **Q4:** What is the key limitation of the few-shot CoT approach identified by the authors? Does this concern apply to your planned Task 2 use case? 
+
+    * Answer: test
+
+* **Q4:** What is the key limitation of the few-shot CoT approach identified by the authors? Does this concern apply to your planned Task 2 use case?
+
+    * Answer: test
 
 **Key terms — write your own definition after reading:**<br>
 | Term | Your definition (in your own words) |
