@@ -158,27 +158,22 @@ Overall, this exercise was a great comparison between a couple of popular AI too
 
 | VERSION 1 — Zero-shot prompt (write verbatim):  | 
 | :-- |
-| <br>    |
-| <br>     |
-| <br>     |
+| write a python program to scan historic written records into a digital format. |
 
 
-| V1 output quality (1–5): ___. Two weaknesses I identified: | 
+| V1 output quality (1–5): <u> 3 </u>. Two weaknesses I identified: | 
 | :-- |
-|  <br>    |
-|  <br>    |
-|  <br>    |
+| 1. Assumed simple OCR could be used to perform character recognition. |
+| 2. Assumed these records are in english. |
 
 
 
 |VERSION 2 — +Role specification (write verbatim — include V1 plus new role addition): | 
 | :-- |
-|  <br>    |
-|  <br>    |
-|  <br>    |
+| you are an expert python developer and technical architect. write a python program to scan historic written records into a digital format. |
 
 
-| V2 output quality (1–5): ___. What improved vs. V1: | 
+| V2 output quality (1–5): ____. What improved vs. V1: | 
 | :-- |
 |   <br>   |
 |   <br>   |
