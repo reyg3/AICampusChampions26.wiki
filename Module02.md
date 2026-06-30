@@ -161,10 +161,10 @@ Overall, this exercise was a great comparison between a couple of popular AI too
 | write a python program to scan historic written records into a digital format. |
 
 
-| V1 output quality (1–5): <u> 3 </u>. Two weaknesses I identified: | 
+| V1 output quality (1–5): <u>2</u>. Two weaknesses I identified: | 
 | :-- |
 | 1. Assumed simple OCR could be used to perform character recognition. |
-| 2. Assumed these records are in english. |
+| 2. Assumed these records are on square sheets of paper. |
 
 
 
@@ -173,48 +173,38 @@ Overall, this exercise was a great comparison between a couple of popular AI too
 | you are an expert python developer and technical architect. write a python program to scan historic written records into a digital format. |
 
 
-| V2 output quality (1–5): ____. What improved vs. V1: | 
+| V2 output quality (1–5): <u>3</u>. What improved vs. V1: | 
 | :-- |
-|   <br>   |
-|   <br>   |
-|  <br>    |
+| 1. Improved file type handling. Previous version just handled PDFs. |
+| 2. Added preprocessing for "deskewing, denoising, and binarizing degraded paper." |
+| 3. Added orchestration and batch-processing so a single bad file won't stop processing. |
 
 
 | VERSION 3 — +Few-shot example (paste or describe your example, then the prompt): | 
 | :-- |
-|  <br>    |
-|  <br>    |
-|  <br>    |
+|  I provided an image of a CIRCULAR thermograph for temperature. Claude was assuming these were square or full sheet records. In addition to the attached thermograph image my prompt read: you are an expert python developer and technical architect. write a python program to scan historic written records into a digital format. attached is an example of one of the written historic records. |
 
 
 
-| V3 output quality (1–5): ___. What improved vs. V2: | 
+| V3 output quality (1–5): <u>4</u>. What improved vs. V2: | 
 | :-- |
-|  <br>    |
-|  <br>    |
-|  <br>    |
+| Claude actually performed exceptionally well. It seems to have incorporated some chain of thought processing to determine how to handle the odd shape of the thermograph card. It also identified the card brand and dimensions to more accurately pin point the ink marks. It also accurately read text from the card and displayed it as it's sample output. |
 
 
 
 | VERSION 4 — +Chain-of-thought instruction (write full verbatim V4 prompt): | 
 | :-- |
-|   <br>   |
-|  <br>    |
-|  <br>    |
+| you are an expert python developer and technical architect. write a python program to scan historic written records into a digital format. attached is an example of one of the written historic records. Assess the dimensions of the card, polar intersecting points of ink, collect and store the reading in a structure format, then create a mechanism for researchers to see and use the data in future research. |
 
 
 
-| V4 output quality (1–5): ___. What improved vs. V3: | 
+| V4 output quality (1–5): <u>4</u>. What improved vs. V3: | 
 | :-- |
-|   <br>   |
-|  <br>    |
-|  <br>    |
+| It now understood that we are gathering data to be stored and served to researchers. It detected in the previous prompt that not all thermographs are the same size or uniform in any way. Circular/polar cards are far more difficult to digitize because of the nature of their shape. These were things that were addressed in the latest v4 prompt. It also clearly stated "Why this is not an OCR problem." as part of it's output. |
 
 | 150-word reflective note — which technique produced the biggest jump? What remains unresolved? | 
 | :-- |
-|   <br>   |
-|  <br>    |
-|  <br>    |
+| The biggest jump happened when I attached an image of the thermograph cards I'd like to scan. Only when Claude could "see" the card is when it understood what it is working with. Not all thermograph cards are the same shape or size and we have quite the number of them on Tumamoc to process. Meaning, this discovery will happened a few times as it learns the new dimensions of other cards and various ink colors and various line clarity. |
 
 
 ### Task 3: Hallucination Detection Audit [45 min]
