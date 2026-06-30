@@ -153,10 +153,7 @@ Overall, this exercise was a great comparison between a couple of popular AI too
 
 | My target task (describe specifically — not 'emails' but the specific type, audience, and purpose): |
 | :-- |
-|  <br>  |
-|  <br>   |
-|  <br>    |
-
+| The digitizing of historic written records on Tumamoc. This will be used to create an API/DB to make the data accessible to researchers across the globe. |
 
 
 | VERSION 1 — Zero-shot prompt (write verbatim):  | 
