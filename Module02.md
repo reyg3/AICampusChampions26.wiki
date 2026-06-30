@@ -125,13 +125,15 @@ with human feedback](https://proceedings.neurips.cc/paper_files/paper/2022/file/
 | P2 | Gemini 3.5 (Flash) | Produced an 86 word summary that provided some highlights but lacked some detail. | 5 | 5 | 4 | Claude Opus 4.8 | Produced a 99 word summary that had more detail and a better generic tone for a non-specialized audience. | 5 | 5 | 5 |
 | P3 | Gemini 3.5 (Flash) | Produced more code and successfully implemented everything from the prompt. It built a function and imported python's typing which I like since I come from strictly typed language background. | 5 | 5 | 5 | Claude Opus 4.8 | Also successfully implemented everything that was asked. Did not use typing and was much more simple code. Only 8 total lines if you ignore the detailed docstring comment. Also provided a usage example and was implemented properly. | 5 | 5 | 4 |
 | P4 | Gemini 3.5 (Flash) | Came across as more professional. Had better word choice and ending. Structured the output as an email where I fill in the blanks. The output was just the email draft with no explanation from Gemini. | 5 | 5 | 5 | Claude Opus 4.8 | Similar format/structure where I fill in the blanks. This output was a little less formal or had word choices that I wouldn't have made. It also offered to suggest a few colleagues who would be a great fit for their event. Claude also provided a summary explanation of the draft it created. | 4 | 4 | 5 |
-| P5 | Gemini 3.5 (Flash) |  |  |  |  | Claude Opus 4.8 |  |  |  |  |
+| P5 | Gemini 3.5 (Flash) | Clear and concise argument points. Just output the pro and con sections with no additional information. | 5 | 5 | 5 | Claude Opus 4.8 | Very similar output and argument points. Just produced the pro and con sections. Language was much less formal and had interesting word choices. | 5 | 5 | 4 |
 
 where 
 
 * Acc. = Accuracy (rated 1–5; factual correctness of claims you can independently verify)
 * Rel. = Relevance (rated 1–5; how well the output addresses the prompt)
 * Fmt. = Format (rated 1–5; appropriateness of structure, length, and presentation)
+
+Overall, this exercise was a great comparison between a couple of popular AI tools. Output and accuracy was very similar between Gemini and Claude. Claude seemed to produce more streamlined output -- less code, shorter output -- which isn't a con in any way. Claude also had more informal language use even in the declining to speak at an event exercise.
 
 
 ### Task 2: Prompt Engineering Lab - Four-iteration refinement [60 min]
