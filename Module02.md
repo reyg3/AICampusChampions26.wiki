@@ -271,7 +271,7 @@ Overall, this exercise was a great comparison between a couple of popular AI too
 | E | By 1995, an estimated 50 million people worldwide were using the web | N | Internet Live Stats (<1% of population, ~16 million in 1995); Pingdom ("less than 40 million"); Telefónica (39.2 million in 1995) | Extrinsic/Statistical — inflated/unverifiable figure; 1995 worldwide user estimates range from ~16 million to under 40 million, not 50 million (and these count Internet users broadly, not "web" users specifically) | High |
 | E | This represented rapid adoption unprecedented in the history of communications technology | Uncertain | General characterization; rapid growth is well-documented (Internet Live Stats, Telefónica) but "unprecedented in the history of communications technology" is a subjective superlative not establishable as fact | Extrinsic — unverifiable evaluative claim; the rapid-growth premise is broadly supported, but the absolute superlative cannot be confirmed or refuted against the historical record | Low |
 
-
+I feel extrinsic is the most difficult to detect since you have to find documented evidence of the contrary. When you can't find that evidence you start to wonder if you're searching in the right places and how much time and effort should you continue to contribute to your search.
 
 
 
