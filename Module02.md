@@ -121,11 +121,11 @@ with human feedback](https://proceedings.neurips.cc/paper_files/paper/2022/file/
 **Five-Task Comparison Matrix — complete all cells:**<br>
 | Prompt | Tool A name | Output summary | Acc. (1-5) | Rel. (1-5) | Fmt. (1-5) | Tool B name | Output summary | Acc. (1-5) | Rel. (1-5) | Fmt. (1-5) |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-|  <br>    |     |     |     |     |     |     |     |     |     |    |
-|   <br>   |     |     |     |     |     |     |     |     |     |    |
-|  <br>    |     |     |     |     |     |     |     |     |     |    |
-|  <br>    |     |     |     |     |     |     |     |     |     |    |
-| <br>     |     |     |     |     |     |     |     |     |     |    |
+| P1 | Gemini 3.5 (Flash) |     |     |     |     |     |     |     |     |    |
+| P2 | Gemini 3.5 (Flash) |     |     |     |     |     |     |     |     |    |
+| P3 | Gemini 3.5 (Flash) |     |     |     |     |     |     |     |     |    |
+| P4 | Gemini 3.5 (Flash) |     |     |     |     |     |     |     |     |    |
+| P5 | Gemini 3.5 (Flash) |     |     |     |     |     |     |     |     |    |
 
 where 
 
