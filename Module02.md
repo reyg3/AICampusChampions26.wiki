@@ -244,10 +244,10 @@ Overall, this exercise was a great comparison between a couple of popular AI too
 **Tool Annotation Table:**<br>
 | Tool name | Modality | Access status | Best use case for my role | Key institutional concern |
 | :-- | :-- | :-- | :-- | :-- |
-| <br> |  |  |  |  |
-| <br> |  |  |  |  |
-| <br> |  |  |  |  |
-| <br> |  |  |  |  |
+| Claude Code | Code | Institutional via AWS Bedrock | Simple code generation | Code generation accuracy as it processes data |
+| OpenCV | Computer Vision | OpenSource | Visual recognition of written data | Does model store or transmit images |
+| GitHub Copilot | Code | Free/Institutional | Code completion and reviews | Accuracy in recommendations and reviews |
+| Gemini | Text | Free/Institutional | General research and data aggregation | Is data used to train model |
 
 
 *** 
