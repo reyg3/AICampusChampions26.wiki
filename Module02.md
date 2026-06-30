@@ -230,6 +230,21 @@ Overall, this exercise was a great comparison between a couple of popular AI too
 | A | First Games included events such as athletics, cycling, and swimming | Y | Wikipedia (1896 Summer Olympics — athletics, cycling at the Neo Phaliron Velodrome, swimming); History.com |  |  |
 | A | Women were not permitted to compete until the 1920 Antwerp Games | N | Olympics.com (first women Olympians); Wikipedia (Participation of women); Britannica (Paris 1900) | Intrinsic | High |
 | A | Women first competed in select events (limited program) | Y | Olympics.com — women competed in only 5 sports (tennis, sailing, croquet, equestrian, golf); 2.2% of athletes |  |  |
+| A | Olympic motto is Citius, Altius, Fortius | Y | Olympics.com (What is the Olympic motto); Wikipedia (Henri Didon) |  |  |
+| A | Motto means "Faster, Higher, Stronger" | Y | Olympics.com; multiple sources |  |  |
+| A | The motto was adopted at the inaugural modern Games (i.e., 1896) | N | Olympics.com (Olympic motto); CIPC (coubertin.org); Wikipedia (Henri Didon) | Temporal | Medium |
+| B | Adults require between 7 and 9 hours of sleep per night for optimal cognitive function | Y | CDC (MMWR — AASM/NSF/AHA recommend ≥7 and <9 hours); medRxiv (Sleep Duration Trajectories — "at least 7 hours and less than 9 hours per night to maintain optimal health") |  |  |
+| B | During sleep the brain enters a phase called rapid eye movement (REM) sleep | Y | Calm Blog (Stages of Sleep); Simply Psychology (Sleep Stages); bioRxiv (NREM/REM architecture) |  |  |
+| B | During REM sleep the body repairs muscle tissue and releases growth hormone | N | J Clin Sleep Med (Regulation of SWS — "GH secretion is greatest during SWS"); Sleep Vol. 21 (Van Cauter et al. — GH pulse coincides with slow-wave sleep); ScienceDirect (Van Cauter — GH pulse during stages III–IV); Manta Sleep; Biology Insights | Intrinsic — contradicts established science; tissue repair and growth hormone release occur during NREM stage 3 (deep/slow-wave sleep), not REM | High |
+| B | REM is the most physically restorative stage of the cycle | N | Biology Insights ("most physically restorative stage" = N3 deep sleep); Sound Sleep Health; Sleep Advisor; Dr Kumar Discovery (deep sleep handles physical restoration; REM handles cognition/memory) | Intrinsic — contradicts established science; NREM stage 3 (deep sleep) is the most physically restorative stage, while REM is associated with cognitive functions (memory consolidation, emotional processing) | High |
+| B | Chronic sleep deprivation of fewer than 6 hours per night has been linked to increased risk of cardiovascular disease | Y | CDC (Heart Disease — short sleep linked to heart attack/stroke risk); CDC (PCD — short sleep 1.48× CHD risk); PCD (NHANES — very short <6h associated with poorer cardiovascular health) |  |  |
+| B | …linked to increased risk of obesity | Y | CDC (MMWR — short sleep associated with obesity); CDC (Heart Disease — lack of sleep leads to unhealthy weight gain); MMWR (Occupation Groups — short sleep linked to obesity) |  |  |
+| B | …linked to impaired immune response | Y | CDC (PCD — "insufficient sleep also affects immunologic function"); Manta Sleep; Biology Insights (immune function supported during deep sleep) |  |  |
+| B | The average adult takes approximately 7 minutes to fall asleep under normal conditions | N | Sleep Foundation (~10 min average across MSLT naps; normal range 10–20 min); ScienceDirect (Sleep Latency overview — normal mean 10–20 min); Wikipedia (Sleep onset latency — 5–10 min "troublesome," <5 min indicates deprivation); arXiv large-scale study (normal SOL 10–20 min) | Factual — wrong figure; normal sleep onset latency is ~10–20 minutes. A 7-minute latency falls into the "troublesome"/sleep-deprivation range, so framing it as the healthy average misstates the established value | Medium |
+
+
+
+
 
 
 ### Task 4: AI Tool Landscape Annotation [15 min]
