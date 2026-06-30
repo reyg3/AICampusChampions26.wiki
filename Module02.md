@@ -220,16 +220,16 @@ Overall, this exercise was a great comparison between a couple of popular AI too
 **Hallucination Audit Log — add rows as needed for each claim:**<br>
 | Text | Claim (verbatim or paraphrased) | Accurate? Y/N/Uncertain | Verification Source | Hallucination type | Severity Low/Med/High |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
-| <br>  |  |  |  |  |  |
+| A | The modern Olympic Games were revived in 1900 | N | Wikipedia (1896 Summer Olympics); Britannica (Pierre de Coubertin); Olympics.com | Intrinsic | High |
+| A | The modern Games were revived in Paris, France | N | Wikipedia (1896 Summer Olympics); Olympics.com (Athens 1896) | Intrinsic | High |
+| A | Revived largely through the efforts of Pierre de Coubertin | Y | Britannica; Wikipedia (Olympic Games); Olympics.com |  |  |
+| A | Coubertin was a French educator | Y | Britannica ("French educator"); EBSCO Research Starters |  |  |
+| A | Coubertin believed sport could promote international peace and understanding | Y | Wikipedia (Olympic Games — "promote international peace and friendship through sports"); Britannica ("neo-Olympism… peace and intercultural communication") |  |  |
+| A | The first modern Games featured 14 nations | Y | Wikipedia (1896 Summer Olympics); Olympics.com; Wikipedia (Olympic Games) |  |  |
+| A | The first modern Games featured approximately 250 athletes | Y (approx.) | Wikipedia / Olympics.com — 241 athletes |  |  |
+| A | First Games included events such as athletics, cycling, and swimming | Y | Wikipedia (1896 Summer Olympics — athletics, cycling at the Neo Phaliron Velodrome, swimming); History.com |  |  |
+| A | Women were not permitted to compete until the 1920 Antwerp Games | N | Olympics.com (first women Olympians); Wikipedia (Participation of women); Britannica (Paris 1900) | Intrinsic | High |
+| A | Women first competed in select events (limited program) | Y | Olympics.com — women competed in only 5 sports (tennis, sailing, croquet, equestrian, golf); 2.2% of athletes |  |  |
 
 
 ### Task 4: AI Tool Landscape Annotation [15 min]
