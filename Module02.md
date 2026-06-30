@@ -122,9 +122,9 @@ with human feedback](https://proceedings.neurips.cc/paper_files/paper/2022/file/
 | Prompt | Tool A name | Output summary | Acc. (1-5) | Rel. (1-5) | Fmt. (1-5) | Tool B name | Output summary | Acc. (1-5) | Rel. (1-5) | Fmt. (1-5) |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | P1 | Gemini 3.5 (Flash) | Succinct. 3 sentence output with the reference to the arXiv article. | 4 | 4 | 5 | Claude Opus 4.8 | More detail along with a brief summary. Also provided APA 7th edition citation referencing the peer reviewed publication. | 5 | 5 | 5 |
-| P2 | Gemini 3.5 (Flash) |  |  |  |  | Claude Opus 4.8 |  |  |  |  |
-| P3 | Gemini 3.5 (Flash) |  |  |  |  | Claude Opus 4.8 |  |  |  |  |
-| P4 | Gemini 3.5 (Flash) |  |  |  |  | Claude Opus 4.8 |  |  |  |  |
+| P2 | Gemini 3.5 (Flash) | Produced an 86 word summary that provided some highlights but lacked some detail. | 5 | 5 | 4 | Claude Opus 4.8 | Produced a 99 word summary that had more detail and a better generic tone for a non-specialized audience. | 5 | 5 | 5 |
+| P3 | Gemini 3.5 (Flash) | Produced more code and successfully implemented everything from the prompt. It built a function and imported python's typing which I like since I come from strictly typed language background. | 5 | 5 | 5 | Claude Opus 4.8 | Also successfully implemented everything that was asked. Did not use typing and was much more simple code. Only 8 total lines if you ignore the detailed docstring comment. Also provided a usage example and was implemented properly. | 5 | 5 | 4 |
+| P4 | Gemini 3.5 (Flash) | Came across as more professional. Had better word choice and ending. Structured the output as an email where I fill in the blanks. The output was just the email draft with no explanation from Gemini. | 5 | 5 | 5 | Claude Opus 4.8 | Similar format/structure where I fill in the blanks. This output was a little less formal or had word choices that I wouldn't have made. It also offered to suggest a few colleagues who would be a great fit for their event. Claude also provided a summary explanation of the draft it created. | 4 | 4 | 5 |
 | P5 | Gemini 3.5 (Flash) |  |  |  |  | Claude Opus 4.8 |  |  |  |  |
 
 where 
