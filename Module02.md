@@ -121,11 +121,11 @@ with human feedback](https://proceedings.neurips.cc/paper_files/paper/2022/file/
 **Five-Task Comparison Matrix — complete all cells:**<br>
 | Prompt | Tool A name | Output summary | Acc. (1-5) | Rel. (1-5) | Fmt. (1-5) | Tool B name | Output summary | Acc. (1-5) | Rel. (1-5) | Fmt. (1-5) |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| P1 | Gemini 3.5 (Flash) |     |     |     |     | Claude Opus 4.8 |     |     |     |    |
-| P2 | Gemini 3.5 (Flash) |     |     |     |     | Claude Opus 4.8 |     |     |     |    |
-| P3 | Gemini 3.5 (Flash) |     |     |     |     | Claude Opus 4.8 |     |     |     |    |
-| P4 | Gemini 3.5 (Flash) |     |     |     |     | Claude Opus 4.8 |     |     |     |    |
-| P5 | Gemini 3.5 (Flash) |     |     |     |     | Claude Opus 4.8 |     |     |     |    |
+| P1 | Gemini 3.5 (Flash) | Succinct. 3 sentence output with the reference to the arXiv article. | 4 | 4 | 5 | Claude Opus 4.8 | More detail along with a brief summary. Also provided APA 7th edition citation referencing the peer reviewed publication. | 5 | 5 | 5 |
+| P2 | Gemini 3.5 (Flash) |  |  |  |  | Claude Opus 4.8 |  |  |  |  |
+| P3 | Gemini 3.5 (Flash) |  |  |  |  | Claude Opus 4.8 |  |  |  |  |
+| P4 | Gemini 3.5 (Flash) |  |  |  |  | Claude Opus 4.8 |  |  |  |  |
+| P5 | Gemini 3.5 (Flash) |  |  |  |  | Claude Opus 4.8 |  |  |  |  |
 
 where 
 
