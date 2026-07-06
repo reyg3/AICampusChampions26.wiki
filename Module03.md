@@ -36,13 +36,24 @@
 **Guided reading questions (annotate answers as you go):** <br>
 * **Q1:** What type of tasks were used in the Noy & Zhang experiment? Are these tasks
 representative of the most cognitively demanding work in your professional role?
+
+    * ANSWER: The tasks were mostly types of writing from press releases, short reports, analysis, and emails. While we all engage in types of writing throughout the day, these are not the most cognitively challenging parts of my role. I'm tasked with developing technical research solutions for 14 Centers & Programs under ORP in addition to working on our own funded research projects.
+
 * **Q2:** The study found that AI 'compressed' the skill distribution — lower-skilled workers
 improved more. What are the institutional implications of this finding for how AI tools are
 deployed in higher education staff contexts?
+
+    * ANSWER: The "equalizer" finding is interesting. I feel if the task being performed is lacking the criticality for accuracy, then AI can be useful. I'm not saying various roles and tasks are not important but there is a level of human touch that is required to ensure things are done properly and the way we're required to perform those tasks. In my field of research technology development and support there is a similar "equalizer" effect but with great consequences. For example, AI makes everyone a "developer." Folks can have AI produce code that performs a certain task accurately without understanding what the code is doing or if it's written properly. Depending on what this product is, there could be a level of criticality in how the product is written that requires an experienced human developers touch. In addition, we have different types of infrastructure and automation we've built into our solutions and a generic AI coding product generally lacks the nuance of the environments the code needs to run within. This could have major performance impacts or tie up compute for longer than necessary thereby slowing systems down.
+
 * **Q3:** The paper found quality improvements in addition to time savings. What metric was
 used to assess 'quality,' and is that metric applicable to the documents you produce?
+
+    * ANSWER: Blind peer evaluation, quality scoring from 1-7, and grades for writing quality, content quality, and writing originality were used. In my role we have something similar we used for code reviews that are called Pull Requests and is a feature of GitHub. This is a practice we perform daily to ensure the code we've written is achieving what we need it to in addition to being written properly. Once that is verified, we then merge the code into the existing "main" code base to be live.
+
 * **Q4:** What is one methodological limitation of this study that would affect your confidence
 in applying its findings to your specific work context?
+
+    * ANSWER: I touched on this as part of my previous responses. The tasks performed were general in nature and didn't necessarily require domain knowledge or expertise. Not to say these methodologies can't apply to those other domains. They just require a level of nuance and adaptation to be useful and impactful.
 
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition (In your own words) |
