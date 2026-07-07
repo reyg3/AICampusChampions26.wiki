@@ -204,38 +204,32 @@ One of the tasks I have with my Technical R&D task is the review of a Sr. engine
 **AI Workflow Canvas — complete all seven boxes:** <br>
 | BOX 1 — Task entry point: What triggers this workflow? What is the desired output? |
 | :-- |
-| <br> |
-| <br> | 
+| The need to review and evaluate a final engineering report to determine the feasibility and next steps for the next student cohort. |
+| Desired output is a clear concise guide and set of talking points to determine the next best steps. | 
 
 | BOX 2 — Data inputs: What information goes in? Data sensitivity classification (Low/Med/High): |
 | :-- |
-| <br> |
-| <br> | 
+| The non-confidential student report for their open source solution is what is provided. I'd rank this as a low to medium classification since the intended product and solution outline will eventually be freely available. | 
 
 | BOX 3 — AI tool selected + rationale: Why this tool for this task? Is it institutionally approved? |
 | :-- |
-| <br> |
-| <br> | 
+| Claude within the GenAI university platform was used. |
 
 | BOX 4 — Prompt strategy: What prompting approach (zero-shot, few-shot, CoT)? Role specification? |
 | :-- |
-| <br> |
-| <br> | 
+| Initially, I used zero-shot and provided a basic input which produced the output I was looking for. The findings in Claude's output was going to steer the next set of inputs so I can focus and learn about the items that need the most attention. |
 
 | BOX 5 — AI output review checkpoint: What specifically do you check? For accuracy? Tone? Bias? Completeness? |
 | :-- |
-| <br> |
-| <br> | 
+| This report is very long at 168 pages, 30,000 words, and technical diagrams. I was able to get specific areas and pages to focus on to verify the output that was produced. These checks were for accuracy and to verify completeness of the information. |
 
 | BOX 6 — Human verification step (REQUIRED): What human action confirms quality before the output is used? |
 | :-- |
-| <br> |
-| <br> | 
+| The verification of the output information to the document provided for the analysis. |
 
 | BOX 7 — Output + disclosure decision: Format, destination, and disclosure action (if any): |
 | :-- |
-| <br> |
-| <br> | 
+| Having Claude produce a talking points guide for the mentor conversation is useful and should be disclosed. Especially if the talking points were not all verified against the final student report. There may be some inaccuracies an overreliance should not take place for the sake of time. |
 
 
 ***
