@@ -58,11 +58,11 @@ in applying its findings to your specific work context?
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition (In your own words) |
 | :-- | :-- |
-| **Randomized controlled trial (RCT)** | |
-| **Treatment effect** | |
-| **Skill compression** | |
-| **Task completion time** | |
-| **Output quality assessment** | |
+| **Randomized controlled trial (RCT)** | Participants are randomly assigned either to the treatment or control groups where treatment is given access to what's being tested (ChatGPT) and control which are not given access. |
+| **Treatment effect** | The measured effect of the treatments group expose to what's being tested. |
+| **Skill compression** | The closing of the gap between highly skilled and non-skilled individuals. |
+| **Task completion time** | Total time spent in minutes to complete and assigned task. That time is the metric used to measure productivity. |
+| **Output quality assessment** | The process used to grade work performed by participants. |
 
 ### Reading 2: [Navigating the Jagged Technological Frontier](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4573321) (Dell'Acqua et al., 2023)
 
@@ -79,19 +79,31 @@ frontier tasks perform WORSE than those who didn't use AI?
 
 **Guided reading questions (annotate answers as you go):** <br>
 * **Q1:** What is the 'jagged frontier' and why is it 'jagged' rather than a smooth capability boundary?
+
+    * ANSWER: The jagged frontier speaks to the variance of performance of AI. Some things it works exceptionally well at. Others, like qualitative data analysis, are lacking the human touch, understanding, or intuition.
+
 * **Q2:** How did Dell'Acqua et al. identify which tasks were 'inside' vs. 'outside' the frontier experimentally? What implications does this classification method have for practitioners who cannot run experiments?
+
+    * ANSWER: Inside the frontier were tests, identified through pretesting, that AI was exceptional at. Outside the frontier are more complex tasks designed so AI would struggle unless given human guidance. For those who don't have the ability to pretest, it is recommended to test via trial and error which isn't feasible in all cases and sometimes difficult to vet the results of the output.
+
 * **Q3:** What does the 'centaur' collaboration style mean in this paper? What does the 'cyborg' style mean? Which is more appropriate for the task you will complete in Task 2?
+
+    * ANSWER: Centaur collaboration style is where the human acts as the "strategic director" for AI and delegates tasks. The Cyborg collaboration style is where the human and AI work back and forth on the same task and building off each other's output in real time. For the task I'm choosing I will be using a Centaur collaboration style. 
+
 *  **Q4:** The paper found performance degradation for AI-assisted workers on outside- frontier tasks. What cognitive mechanism do the authors propose to explain this? Do you find the explanation convincing?
+
+    * ANSWER: The paper cites overreliance or "falling asleep at the wheel." AI exceptional performance on inside the frontier tasks creates a false sense of security and can lead folks to a false sense of security. AI's ability to produce highly coherent and persuasive output makes incorrect solutions seem believable. This was proven in the study when consultants using AI for outside the frontier tasks were shown to be incorrect 19% of the time. This suggest that AI is actively distracting or persuading humans from applying their own touch and understanding of qualitative data that contradicted the AI output.
+
 
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition (In your own words) |
 | :-- | :-- |
-| **Jagged technological frontier** | |
-| **Centaur collaboration** | |
-| **Cyborg collaboration** | |
-| **Over-reliance** |   |
-| **Inside-frontier task** |  |
-| **Outside-frontier task** |  |
+| **Jagged technological frontier** | This is the concept of AI improving performance for some tasks and worsening it for others. A simple example is the human understanding of qualitative data where AI operates in a more qualitative manner. |
+| **Centaur collaboration** | A style of AI collaboration where the human acts as the "strategic director" delegating tasks to AI. |
+| **Cyborg collaboration** | A style of AI collaboration where the human and AI work back-and-forth on the same task and building on each other's output in real-time. |
+| **Over-reliance** | Also known as "falling asleep at the wheel" is the tendency for users to automatically accept AI output as correct even when flawed due to a false sense of security derived from AI's exceptional performance on other tasks. |
+| **Inside-frontier task** | Tasks that AI is exceptional at and falls with in the AI's current capabilities. Outputs are correct and accurate. |
+| **Outside-frontier task** | Tasks that AI cannot yet handle reliably. Output needs human attention to ensure correctness and accuracy. |
 
 
 ***
