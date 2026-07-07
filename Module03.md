@@ -183,10 +183,10 @@ One of the tasks I have with my Technical R&D task is the review of a Sr. engine
 **Scenario Verdict Form:** <br>
 | Scenario | Appropriate? Y/N/Depends | Disclose? Y/N | To whom | Policy cited | 1-sentence reasoning |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-|  <br> |  |  |  |  |  |
-|  <br> |  |  |  |  |  |
-|  <br> |  |  |  |  |  |
-|  <br> |  |  |  |  |  |
+| 1 | Depends | Y | Students | AI Tools & Data Use Guide / ISO-1500-G4 (data use) / Code of Academic Integrity | While use of an approved AI tool might not go against policy, disclosure to students should be made if the same expectation is required for them. |
+| 2 | Y | Y (simple footnote) | Newsletter recipients and dept. chair | AI Tools & Data Use Guide — free tools approved for Public data | Reviewed public data being disseminated using free tools. |
+| 3 | Depends | Y | Committee | AI Tools & Data Use Guide — non-Public data on a non-enterprise tool would violate the decision table | Must use and approved tool for data pertaining to a faculty member. |
+| 4 | N | Y | Supervisor (DRC) / ISO / FERPA | AI Tools & Data Use Guide decision table (non-enterprise tools = No for FERPA/Restricted & Regulated) + FERPA footnote; FERPA (federal law, applies regardless of institutional policy gap) | Not acceptable to use student disability data in a non-approved university tool. |
 
 
 
