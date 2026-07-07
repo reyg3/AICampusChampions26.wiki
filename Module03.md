@@ -130,13 +130,15 @@ identified data; 5=Student PII, FERPA, HIPAA, or proprietary research data.
 | Budget Review | monthly | 1hr | 3 | 5 | 1 | Y |
 | Code Writing | multiple times per week | 2hrs | 5 | 4 | 5 | N |
 | Code Review | weekly | 3hrs | 5 | 4 | 4 | Y |
-| Technical R&D | weekly | 5hrs | 5 | 3 | 5 | N |
+| Technical R&D | weekly | 5hrs | 5 | 3 | 4 | N |
 
 ANSWER: Based on the scoring instructions my 2 candidates are my monthly budget reviews and weekly code review. The weekly code reviews technically contain private unreleased research data but the scoring instructions made this the second candidate.
 
 My monthly budget reports are produced by our ORP business team and are for review for expenditures and salaries within my subaccount. I could potentially produce projections for expenses by instructing (centaur) AI to look at historic trends in spending and the time of year it takes place. This could potentially give me a better understanding of what the overall subaccount budget will look like later in the fiscal year.
 
 The second candidate which might work if I use an offline model within Ollama is the manual process of performing code reviews for our full-time and student developers. We use GitHub for our codebase repository and I can take a simple/small pull request and find an Ollama model that is designed for coding and determine if I derive an inside or outside the frontier output from the model.
+
+One of the tasks I have with my Technical R&D task is the review of a Sr. engineering student project from this past school year. Engineering students are tasked with a year long project to demonstrate what they've learned over their time in the engineering college programs. I was a mentor along with some researchers from B2 on a shipping container agriculture project. While a lot of my Technical R&D tasks usually contain private research data, the idea behind the Sr. engineering student project is to design an open source framework using open hardware to replicate a commercial project that no longer exists. This document review will be the subject of my Task 2.
 
 ### Task 2: AI-Assisted Task Completion with Full Documentation [90 min]
 
@@ -152,21 +154,21 @@ The second candidate which might work if I use an offline model within Ollama is
 **Task Completion Log:** <br>
 | Task description (specific — not 'email' but the exact type, audience, and purpose): |
 | :-- |
-|  <br>   |
-|  <br>   |
+| Reviewing Sr. engineering student design day project looking at designing an open framework for growing leafy greens in enclosed shipping containers. |
 
 | Tool(s) used. Data sensitivity confirmed: Low / Medium: |
 | :-- |
-|  <br>   |
+| Claude |
 
 
-| Normal time for this task (from memory): ___. Actual time this session: ___ |
+| Normal time for this task (from memory): <u>5hrs</u>. Actual time this session: ___ |
 | :-- |
 |  <br>   |
 
 | PROMPT SEQUENCE — add rows for each prompt used: |
 | :-- |
-|  <br>   |
+| Please review this final report and provide a concise summary. <br />OUTPUT: test |
+|  |
 
 
 ### Task 3: Academic Integrity Scenario Analysis [30 min]
