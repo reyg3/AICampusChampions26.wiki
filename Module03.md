@@ -167,8 +167,9 @@ One of the tasks I have with my Technical R&D task is the review of a Sr. engine
 
 | PROMPT SEQUENCE — add rows for each prompt used: |
 | :-- |
-| Please review this final report and provide a concise summary. <br />OUTPUT: test |
-|  |
+| INPUT: Please review this final report and provide a concise summary. <br />OUTPUT: Provided a concise review of the final report in sections: The Problem, The Solution, Key Decisions and Requirements, and Results. |
+| INPUT: The project mentors are going to have a discussion about the final report. What are some areas to focus on to determine what a second iteration would look like and what it would take to complete the project in its entirety. <br />OUTPUT: Claude produced a very detailed output by section. 7 in total. It accurately shows what students completed and what they informed us of that needs some additional work. It also outlined institutional challenges such as networking and IAM via AWS and the university network at a remote site like B2.|
+| INPUT: Provide a concise list of unfinished items that could be part of a second Sr. engineering student design project. This will be a guide for our mentor project review discussion and potentially a draft outline of what we'll look for the next cohort of students to work on. <br />OUTPUT: Produced a detailed output indicating what was left unfinished and what a potential new cohort of students could work on. It also offered to produce a one-pager outline to use as a discussion guide with mentors. In addition to the existing work done that might need some completion, it also flagged the need to migrate away from proprietary sensors that lock users into some proprietary systems. One of the main goals is to use off the shelf or open source hardware to avoid vendor lock in. It concluded that the next student cohort could either continue finishing the existing implementation or start on a new second phase working on open hardware. |
 
 
 ### Task 3: Academic Integrity Scenario Analysis [30 min]
