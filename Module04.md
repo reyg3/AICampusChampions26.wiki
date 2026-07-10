@@ -37,10 +37,22 @@ your annotations feed directly into the task templates below.
 
 **Guided reading questions — annotate answers as you go:**<br>
 * **Q1:** Buolamwini & Gebru use the Fitzpatrick skin type scale as a measurement instrument. What are its limitations for this study? How does measurement instrument choice become a source of bias in the study itself — and what does that imply for how we interpret the findings?
+
+    * ANSWER: The Fitzpatrick skin type scale is a six point system labeled from Type I to Type VI originally developed by dermatologist to determine skin cancer risk. This system is skewed towards lighter or “white” skinshades and is more coarse with the “sepia spectrum” across the rest of the world. This implies that the findings might understate the disparities due to the coarseness of the scale for darker skin.
+
 * **Q2:** The study found that DARKER-SKINNED FEMALES showed the largest accuracy disparity across all three commercial systems tested. What combination of representation bias (in training data) and measurement bias (in the Fitzpatrick scale) could account for this specific intersectional pattern?
+
+    * ANSWER: Commercial and benchmark datasets are overwhelmingly composed of lighter-skinned subjects and mostly male. The IJB-A bencmarks darker females represent only 4.4% of the data. 
+
 * **Q3:** The paper was published in 2018. IBM, Microsoft, and Face++ were notified of the findings. What remediation steps did these companies take? Were those steps sufficient to address the root causes identified in the paper? (Note: subsequent audits by
 researchers including the ACLU in 2018 and 2019 found continued disparities.)
+
+    * ANSWER: 
+
 * **Q4:** If a university deployed a facial recognition system for building access management, what populations would be most at risk based on the Gender Shades findings? What governance steps would be required before such a deployment?
+
+    * ANSWER: 
+
 
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition (in your own words |
