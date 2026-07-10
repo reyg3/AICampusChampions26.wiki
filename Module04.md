@@ -42,16 +42,16 @@ your annotations feed directly into the task templates below.
 
 * **Q2:** The study found that DARKER-SKINNED FEMALES showed the largest accuracy disparity across all three commercial systems tested. What combination of representation bias (in training data) and measurement bias (in the Fitzpatrick scale) could account for this specific intersectional pattern?
 
-    * ANSWER: Commercial and benchmark datasets are overwhelmingly composed of lighter-skinned subjects and mostly male. The IJB-A bencmarks darker females represent only 4.4% of the data. 
+    * ANSWER: Commercial and benchmark datasets are overwhelmingly composed of lighter-skinned subjects and mostly male. The IJB-A benchmarks darker females represent only 4.4% of the data. In turn, default camera settings, benchmarks, and application settings are calibrated for lighter skin because that is the majority of the data. Thereby resulting in information loss of dark skinned subjects.
 
 * **Q3:** The paper was published in 2018. IBM, Microsoft, and Face++ were notified of the findings. What remediation steps did these companies take? Were those steps sufficient to address the root causes identified in the paper? (Note: subsequent audits by
 researchers including the ACLU in 2018 and 2019 found continued disparities.)
 
-    * ANSWER: 
+    * ANSWER: I could not find any information of these efforts in the readings or anything meaningful using external sources talking about remediation efforts. based on the readings the audit found that none of the companies provided documentation regarding training data or reported performance metrics diaggregated by demographic subgroups. One potential core issue with this bias is that the systems these companies used were developed as a standard for a different industry.
 
 * **Q4:** If a university deployed a facial recognition system for building access management, what populations would be most at risk based on the Gender Shades findings? What governance steps would be required before such a deployment?
 
-    * ANSWER: 
+    * ANSWER: darker skinned females would be at most risk due to misclassification and lack of core data. They are the marginalized demographic in this data. In addition, darker skinned individuals as a whole would also fall into the at risk category. The study also found that some systems struggle with younger subjects between 18 and 30 years of age who would possibly make up a significant portion of the population on a university campus. Governance would require significant testing to ensure that there is equal representation beyond the standard Fitzpatrick skin color scale. This system (in house or vendor) would require regular audits, and set standards for accuracy across the skin color spectrum.
 
 
 **Key terms — write your own definition after reading:** <br>
