@@ -81,10 +81,22 @@ researchers including the ACLU in 2018 and 2019 found continued disparities.)
 
 **Guided reading questions — annotate answers as you go:** <br>
 * **Q1**: What is the 'stochastic parrot' metaphor and what precise claim does it make about the relationship between LLM-generated text and meaning or understanding? Do you find this framing accurate, overstated, or understated?
+
+    * ANSWER: The stochastic parrot metaphor is in reference to the stitching together of words in linguistic forms based on the highest probability of the next word in the sequence. This is done without any understanding or reference to meaning. Accuracy is entirely based on the training LLMs have and how well their perform string prediction. 
+
 * **Q2:** Section 6.2 argues that LLM training on internet text encodes and amplifies existing social biases because internet text over-represents certain demographics and viewpoints. How does this argument connect to the Gender Shades findings from Reading 1?
+
+    * ANSWER: 
+
 * **Q3:** The paper was published at FAccT 2021 and generated significant controversy, partly because it led to a researcher's departure from Google. Does the paper's institutional context (two of its four authors were at Google; one was asked to retract or
 remove her name) affect how you read its arguments? Why or why not?
+
+    * ANSWER: 
+
 * **Q4:** Wei et al. (2022) — which you read in Module 2 — argue that emergent reasoning capabilities in LLMs suggest something beyond pure pattern-matching. Does this finding challenge, complement, or leave unaddressed the Bender et al. 'stochastic parrot' claim? Explain your reasoning.
+
+    * ANSWER: 
+
 
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition in your own words) |
