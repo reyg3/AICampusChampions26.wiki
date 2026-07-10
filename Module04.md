@@ -57,11 +57,11 @@ researchers including the ACLU in 2018 and 2019 found continued disparities.)
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition (in your own words |
 | :-- |  :-- |
-| **Intersectional bias** |  |
-| **Fitzpatrick skin type scale** |   |
-| **Representation bias** |  |
-| **Benchmark dataset bias** |  |
-| **Accuracy disparaty** | |
+| **Intersectional bias** | The algorithmic performance gaps between multiple identity categories within the data. ex. gender, skin color |
+| **Fitzpatrick skin type scale** | A scientific skin color classification system designed to determine skin cancer risk. |
+| **Representation bias** | The under representation of demographics (gender, skin color) within the data sets. |
+| **Benchmark dataset bias** | Benchmarks that are derived from skewed data containing gender and skin color bias due to the lack of representative data. |
+| **Accuracy disparity** | A greater gap in the error rate across demographic subgroups within the same system. Again, from a skewed core data set that lacks true representation causing this disparity. |
 
      
 ### Reading 2: [On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?](https://dl.acm.org/doi/pdf/10.1145/3442188.3445922) (Bender et al., 2021)
