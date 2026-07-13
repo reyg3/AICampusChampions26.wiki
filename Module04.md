@@ -86,25 +86,25 @@ researchers including the ACLU in 2018 and 2019 found continued disparities.)
 
 * **Q2:** Section 6.2 argues that LLM training on internet text encodes and amplifies existing social biases because internet text over-represents certain demographics and viewpoints. How does this argument connect to the Gender Shades findings from Reading 1?
 
-    * ANSWER: 
+    * ANSWER: The reading talks about hegemonic dominance stating that internet data over represents younger users, typically male, from developed countries. This is similar to gender shades as there is an over representation in lighter skin shades and not enough for darker shades.
 
 * **Q3:** The paper was published at FAccT 2021 and generated significant controversy, partly because it led to a researcher's departure from Google. Does the paper's institutional context (two of its four authors were at Google; one was asked to retract or
 remove her name) affect how you read its arguments? Why or why not?
 
-    * ANSWER: 
+    * ANSWER: The paper's institutional context was explicitly stated since some authors were required by their employer to remove their names. The fact that corporate pressure was a factor highlights the acknowledgement and accountability the corporate organizations have and their understanding of the bias that currently exists.
 
 * **Q4:** Wei et al. (2022) — which you read in Module 2 — argue that emergent reasoning capabilities in LLMs suggest something beyond pure pattern-matching. Does this finding challenge, complement, or leave unaddressed the Bender et al. 'stochastic parrot' claim? Explain your reasoning.
 
-    * ANSWER: 
+    * ANSWER: I think there is a balance of the two. Similar to the way you set the "temperature" of a model. CoT reasoning is a very detailed guide to help steer and drive the probability of responses dependent on the training information available and how much reasoning was provided.
 
 
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition in your own words) |
 | :-- | :-- |
-| **Stochastic parrot** | |
-| **Bias encoding in training data** | |
-| **Misdirected research efforts** | |
-| **Coherence without comprehension** | |
+| **Stochastic parrot** | A metaphor for an LLMs ability to generate text based responses without and understanding of any meaning. |
+| **Bias encoding in training data** | The over representation of demographics and information used and derived in developed countries that provides models with a biased set of outputs. |
+| **Misdirected research efforts** | The focus on developing models to do well on benchmark testing rather than developing models that understand meaning and nuance in their output. |
+| **Coherence without comprehension** | The process in which humans search for meaning and intent in fluent text when it isn't present in LLM output. |
 
 ***
 
@@ -127,9 +127,7 @@ remove her name) affect how you read its arguments? Why or why not?
 **Case Analysis Forms — complete for BOTH cases:** <br>
 | CASE 1: Gender Shades (Buolamwini & Gebru, 2018) Section 1 — Bias identified and how <br> measured (include specific magnitude): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| The study shows the intersectional accuracy disparities in large commercial gender classification systems. This ultimately derived  |
 
 | Section 2 — Who was harmed and through what institutional mechanism: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  |
 | :-- |
