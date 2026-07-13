@@ -153,9 +153,9 @@ remove her name) affect how you read its arguments? Why or why not?
 
 | Section 3 — Root cause classification: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  |
 | :-- |
-| Proxy Variable/Data Bias: |
-| Lack of Transparency/Proprietary Bias: |
-| Institutional Misapplication: |
+| Historical Bias: Tool contains factors of long-standing social marginalization such as poverty or homelessness which reflects a justice system where human bias influences key decisions. |
+| Representations Bias: Clear bias towards skin color and the source highlights that most validity studies for these tools were "moderate at best." |
+| Measurement Bias: An algorithm used  |
 
 | Section 4 — Remediation proposed/implemented — sufficiency evaluation: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  |
 | :-- |
