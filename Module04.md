@@ -135,15 +135,13 @@ remove her name) affect how you read its arguments? Why or why not?
 
 | Section 3 — Root cause classification (check applicable + one sentence evidence per <br> category): &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;   |
 | :-- |
-| Training Data/Representation Bias |
-| Measurement/Sensor Bias |
-| Institutional/Documentation Bias |
+| Training Data/Representation Bias: Benchmarks are derived mostly of lighter skinned individuals therefore skewing training data. |
+| Measurement/Sensor Bias: Camera sensors are often calibrated for lighter skinned individuals to expose lighter skin and leading to "information loss" that make it more difficult to classify darker-skinned subjects. |
+| Institutional/Documentation Bias: Companies didn't provide documentation on the demographic composition of the training data. This is a lack of transparency and accountability. |
 
 | Section 4 — Remediation proposed/implemented — and was it sufficient? Why or why not? &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;    |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+|  |
 
 | CASE 2: [Your chosen case — Obermeyer et al. 2019 OR ProPublica COMPAS] Section 1 — &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;   <br> Bias identified and how measured: |
 | :-- |
