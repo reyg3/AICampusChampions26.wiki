@@ -145,22 +145,17 @@ remove her name) affect how you read its arguments? Why or why not?
 
 | CASE 2: [Your chosen case — Obermeyer et al. 2019 OR ProPublica COMPAS] Section 1 — &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;   <br> Bias identified and how measured: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| The bias identified in the ProPublica COMPAS article was the system would flag balck defendants as future criminals at twice the rate of white defendants. This was measured by analyzing 7000 arrested in Broward County, Florida and tracked if they were charged with new crimes the following 2 year period. |
 
 | Section 2 — Who was harmed and through what institutional mechanism: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| The primary group harmed were black defendants who were potentially subject to harshers legal outcomes based on their unreliable scores. These scores were used by the judicial system in Florida to overturn plea deals, revoke or increase bond amounts, and whether or not defendants were eligible for alternative treatment programs. |
 
 | Section 3 — Root cause classification: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| Proxy Variable/Data Bias: |
+| Lack of Transparency/Proprietary Bias: |
+| Institutional Misapplication: |
 
 | Section 4 — Remediation proposed/implemented — sufficiency evaluation: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  |
 | :-- |
