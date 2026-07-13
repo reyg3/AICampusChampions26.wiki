@@ -155,7 +155,9 @@ remove her name) affect how you read its arguments? Why or why not?
 | :-- |
 | Historical Bias: Tool contains factors of long-standing social marginalization such as poverty or homelessness which reflects a justice system where human bias influences key decisions. |
 | Representations Bias: Clear bias towards skin color and the source highlights that most validity studies for these tools were "moderate at best." |
-| Measurement Bias: An algorithm used  |
+| Measurement Bias: An algorithm used 137 questions as proxies for risk which included inquiries about parents, parents incarceration history, drug use, and their acquaintances. |
+| Aggregation Bias: The reading indicated the tool has a 61% aggregate accuracy rate while making mistakes for black and white defendants in very different ways. |
+| Deployment Bias: While the tool was designed to identify treatment needs, it was deployed to inform punitive decisions like sentencing and bond amounts. |
 
 | Section 4 — Remediation proposed/implemented — sufficiency evaluation: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  |
 | :-- |
