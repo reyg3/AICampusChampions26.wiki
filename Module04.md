@@ -38,7 +38,7 @@ your annotations feed directly into the task templates below.
 **Guided reading questions — annotate answers as you go:**<br>
 * **Q1:** Buolamwini & Gebru use the Fitzpatrick skin type scale as a measurement instrument. What are its limitations for this study? How does measurement instrument choice become a source of bias in the study itself — and what does that imply for how we interpret the findings?
 
-    * ANSWER: The Fitzpatrick skin type scale is a six point system labeled from Type I to Type VI originally developed by dermatologist to determine skin cancer risk. This system is skewed towards lighter or “white” skinshades and is more coarse with the “sepia spectrum” across the rest of the world. This implies that the findings might understate the disparities due to the coarseness of the scale for darker skin.
+    * ANSWER: The Fitzpatrick skin type scale is a six point system labeled from Type I to Type VI originally developed by dermatologist to determine skin cancer risk. This system is skewed towards lighter or “white” skin shades and is more coarse with the “sepia spectrum” across the rest of the world. This implies that the findings might understate the disparities due to the coarseness of the scale for darker skin.
 
 * **Q2:** The study found that DARKER-SKINNED FEMALES showed the largest accuracy disparity across all three commercial systems tested. What combination of representation bias (in training data) and measurement bias (in the Fitzpatrick scale) could account for this specific intersectional pattern?
 
@@ -47,7 +47,7 @@ your annotations feed directly into the task templates below.
 * **Q3:** The paper was published in 2018. IBM, Microsoft, and Face++ were notified of the findings. What remediation steps did these companies take? Were those steps sufficient to address the root causes identified in the paper? (Note: subsequent audits by
 researchers including the ACLU in 2018 and 2019 found continued disparities.)
 
-    * ANSWER: I could not find any information of these efforts in the readings or anything meaningful using external sources talking about remediation efforts. based on the readings the audit found that none of the companies provided documentation regarding training data or reported performance metrics diaggregated by demographic subgroups. One potential core issue with this bias is that the systems these companies used were developed as a standard for a different industry.
+    * ANSWER: I could not find any information of these efforts in the readings or anything meaningful using external sources talking about remediation efforts. based on the readings the audit found that none of the companies provided documentation regarding training data or reported performance metrics disaggregated by demographic subgroups. One potential core issue with this bias is that the systems these companies used were developed as a standard for a different industry.
 
 * **Q4:** If a university deployed a facial recognition system for building access management, what populations would be most at risk based on the Gender Shades findings? What governance steps would be required before such a deployment?
 
@@ -141,7 +141,7 @@ remove her name) affect how you read its arguments? Why or why not?
 
 | Section 4 — Remediation proposed/implemented — and was it sufficient? Why or why not? &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;    |
 | :-- |
-|  |
+| The Pilot Parliaments Benchmark what the proposed solution. In addition they proposed a transparency and accountability framework as a requirement for companies to report the demographic and phenotypic composition of their data. These did not work as additional audits performed in 2018 and 2019 found that the significant disparities continued to persist. Also, the underlying data skews and sensor biases continued to persist. |
 
 | CASE 2: [Your chosen case — Obermeyer et al. 2019 OR ProPublica COMPAS] Section 1 — &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;   <br> Bias identified and how measured: |
 | :-- |
