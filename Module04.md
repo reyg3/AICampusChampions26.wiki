@@ -131,16 +131,13 @@ remove her name) affect how you read its arguments? Why or why not?
 
 | Section 2 — Who was harmed and through what institutional mechanism: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| The primary group harmed are darker-skinned females followed by people of color more broadly. |
 
 | Section 3 — Root cause classification (check applicable + one sentence evidence per <br> category): &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;   |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| Training Data/Representation Bias |
+| Measurement/Sensor Bias |
+| Institutional/Documentation Bias |
 
 | Section 4 — Remediation proposed/implemented — and was it sufficient? Why or why not? &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;    |
 | :-- |
