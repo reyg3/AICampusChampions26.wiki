@@ -161,9 +161,7 @@ remove her name) affect how you read its arguments? Why or why not?
 
 | Section 4 — Remediation proposed/implemented — sufficiency evaluation: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| Proposed recommendations include Eric Holder's call for a federal study into risk scores, bias, and legal challenges of using these under due process rights. With some experts arguing that these should be impermissible unless the defense has access to all underlying data. While Northpointe has defended its model and has refused to disclose its proprietary formula.  |
 
 | 100-word comparative synthesis — shared root causes and differing harm mechanisms: |
 | :-- |
