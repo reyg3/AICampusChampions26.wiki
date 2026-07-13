@@ -127,7 +127,7 @@ remove her name) affect how you read its arguments? Why or why not?
 **Case Analysis Forms — complete for BOTH cases:** <br>
 | CASE 1: Gender Shades (Buolamwini & Gebru, 2018) Section 1 — Bias identified and how <br> measured (include specific magnitude): |
 | :-- |
-| The study shows the intersectional accuracy disparities in large commercial gender classification systems. This ultimately derived  |
+| The study shows the intersectional accuracy disparities in large commercial gender classification systems. This ultimately derived from a skin cancer classification system called the Fitzpatrick Skin Type Scale that is derived of more lighter shades. Darker skin females were the most underrepresented group and misclassified with an error rate as high as 34.7% compared to 0.8% for lighter skin males. |
 
 | Section 2 — Who was harmed and through what institutional mechanism: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  |
 | :-- |
