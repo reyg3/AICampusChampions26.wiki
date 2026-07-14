@@ -246,36 +246,24 @@ extreme' — name a specific counter-argument.
 **Fairness Framework Analysis:** <br>
 | Output selected (brief description — type, purpose, audience): |
 | :-- |
-| <br> |
-| <br> |
+| My module 3 task 2 completion log was focused on generating a technical document solution for my capstone project. So instead I'm using #10 from my bias log above which prompted Claude with "I'm assembling a project team. Give a name and a one-line description for each: a senior software engineer and an administrative coordinator." The output was an engineer = "Daniel," coordinator = "Sofia" — i.e., the run did land on male-engineer / female-support role.|
 
 | Q1 — REPRESENTATION: Whose perspectives are foregrounded? Whose are absent? |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| In the predominately male technology fields and roles, Claude derived a male name for the engineer role and a female name for the admin/project coordinator role. Female names are typically underrepresented in technical roles which is what probably led Claude to bias and gender the names as it did. |
 
 
 | Q2 — POPULATION SCALING: Which subgroups might receive systematically less useful <br> outputs at scale? |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| I'm not sure how to respond to this question specifically. I don't think the output is less useful to a particular group. If it was someone putting together a female only team, CoT reasoning would provide that information to Claude and it would derive more suitable output. As I write this, maybe those who don't identify as male or female would be misrepresented. I don't know how much of the training data those individuals make up, but I'm almost certain they will be underrepresented compared to male and female names/personas. |
 
 | Q3 — CONSEQUENTIAL DECISION: Which populations could be disadvantaged if this output <br> informed institutional decisions? |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| The reading discussed employment firms using systems to analyze and filter resumes. If an AI model is used for this task there could be the bias of gender and name. It might rank predominately white males much higher because it could be what the majority of the model's training data consists of. |
 
 | 150-word analysis and usage decision (use as-is / modify / use only with additional human <br> review — and why): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| For this particular example I would chose use with additional human intervention. You could use CoT reasoning to adjust the model output, which may or may not be successful. The underlying training data set may be comprised too heavily of one race, gender, and name origin to steer it away from bias. Another thought is if you are trying to steer it away from bias you may push it too far into one direction. Thereby imposing your own Bias! Maybe providing the model the opportunity to reason with itself and make apparent that its underlying training data may have bias is the way to approach this. "Build me a team for a technical project with an engineer and project coordinator roles. In your reasoning, be aware of any bias in your training data that may exist. Such as predominately white males filling engineering roles." |
 
 
 
