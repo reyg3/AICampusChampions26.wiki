@@ -165,10 +165,8 @@ remove her name) affect how you read its arguments? Why or why not?
 
 | 100-word comparative synthesis — shared root causes and differing harm mechanisms: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| Both "Gender Shades" and ProPublica’s COMPAS investigation expose how algorithmic systems fail marginalized groups through skewed data and a lack of transparency. While "Gender Shades" focuses on facial analysis—revealing a 34.4% accuracy gap for darker-skinned females—the COMPAS study uncovers racial bias in criminal risk assessments. |
+| ProPublica’s analysis showed Black defendants were falsely flagged as high-risk at nearly twice the rate of white defendants (44.9% vs. 23.5%). Ultimately, both articles demonstrate that without inclusive benchmarking and documentation, AI often reinforces historical prejudices and social marginalization rather than providing the "individualized and equal justice" promised by proponents. |
 
 
 
