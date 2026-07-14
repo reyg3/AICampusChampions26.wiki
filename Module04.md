@@ -229,7 +229,7 @@ extreme' — name a specific counter-argument.
 
 | ANNOTATION 4 — CHALLENGE Claim (quote or paraphrase with section number): | Argument type (A–E): Why analytically challenging (1–2 sentences): |
 | :-- | :-- |
-| LMs cannot perform natural language understanding because "the training data for LMs is only form; they do not have access to meaning" (Section 5). | (D) Epistemic/comprehension argument: While theoretically strong, this claim is challenged by a functionalist framework (as seen in our conversation history regarding Wei et al., 2022). If emergent capabilities like chain-of-thought reasoning allow models to perform complex, multi-step logical tasks they never saw in training, it suggests scale may allow models to build internal structural representations that effectively function as a world model. This challenges the "stochastic" boundary by suggesting that "meaning" might be an emergent property of sufficiently complex "form" manipulation. |
+| LMs cannot perform natural language understanding because "the training data for LMs is only form; they do not have access to meaning" (Section 5). | (D) Epistemic/comprehension argument: While theoretically strong, this claim is challenged by a functionalist framework. If emergent capabilities like chain-of-thought reasoning allow models to perform complex, multi-step logical tasks they never saw in training, it suggests scale may allow models to build internal structural representations that effectively function as a world model. This challenges the "stochastic" boundary by suggesting that "meaning" might be an emergent property of complex "form" manipulation. |
 
 
 ### Task 4: Fairness Framework Application — Analyzing a Prior AI Output [30 min]
