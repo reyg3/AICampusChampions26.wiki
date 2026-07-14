@@ -212,34 +212,22 @@ extreme' — name a specific counter-argument.
 
 | ANNOTATION 1 — COMPELLING Claim (quote or paraphrase with section number): | Argument type (A–E): Why analytically compelling (1–2 sentences): |
 | :-- | :-- |
-| <br> |  |
-| <br> |  |
-| <br> |  |
-| <br> |  |
+| "In collecting ever larger datasets we risk incurring documentation debt," which occurs when datasets are both undocumented and too large to document post-hoc (Section 1/4.4). | (A) Documentation argument: This is analytically sound because it identifies a scaling threshold beyond which accountability becomes financially and practically impossible. It highlights how the rush for "more data" effectively launders unexamined biases into a permanent technical debt. |
 
 | ANNOTATION 2 — COMPELLING Claim (quote or paraphrase with section number): | Argument type (A–E): Why analytically compelling (1–2 sentences): |
 | :-- | :-- |
-| <br> |  |
-| <br> |  |
-| <br> |  |
-| <br> |  |
+| The environmental and financial costs of training massive LMs "doubly punishes marginalized communities" who suffer the environmental consequences of compute-heavy progress without receiving its benefits (Section 1/3). | (B) Environmental / (E) Labor/power argument: This captures the asymmetric distribution of externalities inherent in modern AI development. It moves the analysis from abstract "efficiency" to concrete global justice, identifying how tech-center progress is subsidized by the ecological stability of vulnerable regions. |
 
 
 | ANNOTATION 3 — COMPELLING Claim (quote or paraphrase with section number): | Argument type (A–E): Why analytically compelling (1–2 sentences): |
 | :-- | :-- |
-| <br> |  |
-| <br> |  |
-| <br> |  |
-| <br> |  |
+| "Coherence is in the eye of the beholder"; humans are predisposed to project intent and a world model onto fluent text, even when the underlying system lacks any reference to meaning (Section 6.1). | (D) Epistemic/comprehension argument: This is analytically compelling because it roots the danger of AI not in the machine's "intelligence," but in human cognitive bias. It explains why "ersatz fluency" is so effective at leading researchers and the public "down the garden path." |
 
 
 
 | ANNOTATION 4 — CHALLENGE Claim (quote or paraphrase with section number): | Argument type (A–E): Why analytically challenging (1–2 sentences): |
 | :-- | :-- |
-| <br> |  |
-| <br> |  |
-| <br> |  |
-| <br> |  |
+| LMs cannot perform natural language understanding because "the training data for LMs is only form; they do not have access to meaning" (Section 5). | (D) Epistemic/comprehension argument: While theoretically strong, this claim is challenged by a functionalist framework (as seen in our conversation history regarding Wei et al., 2022). If emergent capabilities like chain-of-thought reasoning allow models to perform complex, multi-step logical tasks they never saw in training, it suggests scale may allow models to build internal structural representations that effectively function as a world model. This challenges the "stochastic" boundary by suggesting that "meaning" might be an emergent property of sufficiently complex "form" manipulation. |
 
 
 ### Task 4: Fairness Framework Application — Analyzing a Prior AI Output [30 min]
