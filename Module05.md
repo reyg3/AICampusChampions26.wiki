@@ -70,7 +70,19 @@ your annotations feed directly into the task templates below.
 
 * **Q4:** How does the NIST AI RMF's definition of 'AI risk' compare to the way your institution currently discusses AI risk in its communications or policies? What risk categories does your institution address? What does it miss?
 
-    * ANSWER:
+    * ANSWER: NIST AI RMF defines risk as the composit of an event’s probability and the magnitude of it’s consiquences. AI is socio-technical and risk can emerge from the intersection of  technical systems, human behavior, and social contexts. The university addresses risk from a mostly academic standpoint to include academic integrity, legal compliance, and ethical responsibility.
+
+   * Risk categories addressed:
+        * Accountable and Transparent: Red-Yellow-Green model requiring instructors to clearly communicate AI expectations in syllabi and students to disclose AI use.
+        * Privace-Enhanced: Focus placed on information security and data use. Providing guidelines to protect sensitive institutional and personal data.
+        * Fair: The universitiy identifies algorithmic bias and inaccuracies.
+        * Safe and Secure: There is specialized guidance for AI in healthcare and information security guidelines for contract vendors.
+
+    * Risk categories missed:
+        * Positive Risk and Opportunity Management: The use of risk management to maximize positive impacts and identify beneficial opportunities.
+        * Environmental and Planetary Impacts: The direct NIST guielines are not present or apparent.
+        * Systemic Socia-Technical Harms: The university has a focus on the campus ecosystem such as student learning outcomes and data security.
+        * Formal Measurements and Tolerance: NIST mentions measuring risk both quantitative and qualitative to define risk tolerance. The university is mostly rule-based such as the Code of Academic Integrity.
 
 
 **Key terms — write your own definition after reading:** <br>
