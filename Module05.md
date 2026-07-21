@@ -140,11 +140,11 @@ institution's current AI guidance?
 
 | Term | Your definition (in your own words) |
 | :-- | :-- |
-| **Multi-stakeholder governance** | |
-| **Human rights-based AI governance** | |
-| **Right to privacy (UNESCO framing)**| |
-| **Meaningful human oversight** | |
-| **Equity in AI benefit distribution** |  |
+| **Multi-stakeholder governance** | This is an inclusive management approach that has shared responsibility and concensus-building across diverse actors that include governments, private sector, academia, and society. |
+| **Human rights-based AI governance** | A framework that anchors the development and use of AI in international human rights law and prioritizes the protection of human dignity and freedoms as a basis for ethical and legal standards. |
+| **Right to privacy (UNESCO framing)**| A right essential to protect human dignity, autonomy, and agency. Requires personal data to be managed throughout the AI lifecycle that allows individuals to retain control. |
+| **Meaningful human oversight** | asdfasdf |
+| **Equity in AI benefit distribution** | asasdfasdf |
 
 
 ***
