@@ -59,7 +59,10 @@ your annotations feed directly into the task templates below.
 
 * **Q2:** NIST lists seven trustworthiness properties for AI systems. Which three are most relevant to AI used in student-facing services at a university, and why?
 
-    * ANSWER: 
+    * ANSWER:
+        * Fair: This is crucial because AI can perpetuate systemic or computational bias based on training data which could lead to discriminatory outcomes based on demographic factors.
+        * Explainable and Interpretable: Students have the right to understand how and why a decision was reached to ensure transparency.
+        * Privacy-Enhanced: Universities handle federally regulated data (PII / FERPA) and AI systems must safeguard private information.
 
 * **Q3:** The NIST framework is 'voluntary' in the U.S. context — there is no current federal law requiring its adoption. What incentive structures (accreditation, grant requirements, litigation risk) might effectively make it de facto mandatory for research universities?
 
