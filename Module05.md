@@ -182,46 +182,55 @@ What is the most common gap across all three?
 | INSTITUTION A (name/type): Dimension 1 — SCOPE (1–5): ___ Justification: Dimension 2 — CLARITY (1–5): ___ Justification: Dimension 3 — ENFORCEMENT (1–5): ___ Justification: Dimension 4 — STUDENT PROTECTIONS (1–5): ___ Justification: Dimension 5 — FACULTY/STAFF RIGHTS (1–5): ___ Justification: Dimension 6 — UPDATE CADENCE (1–5): ___ Justification:|
 | :-- |
 | <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
 
-| INSTITUTION B (name/type): [same six dimensions] |
-| :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+### Source 1: UW–Madison — AI Statements for Course Syllabi
+**Document Type:** Instructional Guidance
 
-| INSTITUTION C (name/type): [same six dimensions] |
-| :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| Dimension | Score | Justification |
+| :--- | :---: | :--- |
+| **SCOPE** | 2 | The policy is strictly limited to the relationship between instructors and students within the context of course syllabi and classroom activities. |
+| **CLARITY** | 4 | It passes the decision test by providing three specific templates ranging from full allowance to prohibition and recommending vetted tools with higher security. |
+| **ENFORCEMENT** | 5 | The document identifies a responsible office (Office of Student Conduct and Community Standards) and cites the specific statutory code (UWS 14.03) for violations. |
+| **STUDENT PROTECTIONS** | 4 | Guidance protects students by explicitly discouraging the use of unreliable AI detection tools and providing links to student-specific conduct resources. |
+| **FACULTY AND STAFF RIGHTS** | 5 | The policy affirms that instructors are the primary authority for determining the pedagogical use of AI within their specific courses. |
+| **UPDATE CADENCE** | 2 | Although the copyright is 2026, the policy lacks a stated review date for the 2024–2025 period and notes it operates in a space of "uncertainty." |
 
-| 200-word synthesis — strongest policy and most common gap: |
-| :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+---
+
+### Source 2: University of Michigan — Course Policies & Syllabi Statements
+**Document Type:** Instructional Guidance
+
+| Dimension | Score | Justification |
+| :--- | :---: | :--- |
+| **SCOPE** | 2 | These guidelines are exclusively designed for faculty and instructors to manage student use within academic courses. |
+| **CLARITY** | 3 | While it provides varied examples, many are described as "agnostic" and lack the precise data governance triggers (like PII restrictions) required for a top score. |
+| **ENFORCEMENT** | 3 | The document refers generally to "school-based academic misconduct processes" but does not name a central responsible governance office for all users. |
+| **STUDENT PROTECTIONS** | 3 | It protects students by stating the university does not support surveillance or plagiarism detection tools due to their unreliability. |
+| **FACULTY AND STAFF RIGHTS** | 5 | The policy explicitly defines instructors as disciplinary experts with the flexibility to choose methodologies and tools for their classrooms. |
+| **UPDATE CADENCE** | 2 | The guidelines state that policies should remain "provisional and subject to change," but there is no fixed review date within the next 12 months. |
+
+---
+
+### Source 3: Stanford University — Course Policies on Generative AI Use
+**Document Type:** Officially Adopted Policy (GSB)
+
+| Dimension | Score | Justification |
+| :--- | :---: | :--- |
+| **SCOPE** | 2 | The policy covers several student groups (MBA, PhD, Undergraduate) but does not address general staff or external contractors. |
+| **CLARITY** | 5 | This policy passes the decision test by explicitly naming "Stanford-approved" tools and prohibiting the use of "high risk data" in any AI model. |
+| **ENFORCEMENT** | 4 | It names the Office of Community Standards and references the GSB assignment preparation policy as the governing authorities for violations. |
+| **STUDENT PROTECTIONS** | 5 | It offers robust privacy protections by distinguishing between vetted university tools and third-party applications that may expose data. |
+| **FACULTY AND STAFF RIGHTS** | 3 | Faculty rights are restricted by a mandate that instructors may not ban AI tools for take-home coursework in MBA and MSx programs. |
+| **UPDATE CADENCE** | 5 | The document features a highly current and specific update date of December 11, 2025, meeting the requirements for active maintenance. |
+
+---
+
+### Synthesis: Policy Strengths and Gaps
+
+The **Stanford University (GSB)** policy is the strongest overall. It is the only document that fully satisfies the **Clarity** requirement by moving beyond "responsible use" to define actionable **data governance controls**. By naming specific vetted platforms (like the AI Playground) and prohibiting the input of "high risk data," it allows a practitioner to make a real decision about safe usage. Furthermore, it is the only source that demonstrates a committed **Update Cadence** with a revision date late in 2025, which is essential given the pace of technological change.
+
+The most common gap across all three policies is **Scope**. All sources focus exclusively on the student-instructor dynamic. None of the documents provide guidance or scoring for **general staff or contractors** performing administrative, financial, or operational tasks. Additionally, while **UW–Madison** has the strongest **Enforcement** clarity due to its direct link to central conduct offices, it joins **U-Michigan** in lacking a hard-coded future review date. This common failure to schedule mandatory updates risks leaving the policies obsolete as new generative AI capabilities emerge.
+
 
 | Guidance Hints |
 | :-- |
