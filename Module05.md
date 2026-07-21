@@ -88,11 +88,11 @@ your annotations feed directly into the task templates below.
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition (in your own words) |
 | :-- | :-- |
-| **AI RMF Core functions <br> (GOVERN, MAP, MEASURE, MANAGE)** |   |
-| **AI trustworthiness properties** ||
-| **AI actor** |  |
-|**Risk management** | |
-| **Principles=based governance** | |
+| **AI RMF Core functions <br> (GOVERN, MAP, MEASURE, MANAGE)** | Core high level functions that organize AI risk managemnt activities throughout the system lifecycle |
+| **AI trustworthiness properties** | Seven socio-technical characteristics that reduce the probability and magnitude of negative consequences. |
+| **AI actor** | Actors are the individuals and organizations that play an active role in the AI system lifecycle. This includes those who design, develop, deploy, and operate AI systems as well as those who provide data or conduct evaluations. |
+|**Risk management** | In the context of AI, it’s the path to minimize potential negative impacts while providing opportunities to maximize positive impacts. |
+| **Principles=based governance** | A part of the GOVERN function that connects technical AI development to organizational values, principles, and strategic priorities. An outcomes-focused and non-prescriptive approach allowing organizations to align risk management with ethical and legal norms. |
 
 ### Reading 2: [UNESCO Recommendation on the Ethics of Artificial Intelligence](https://unesdoc.unesco.org/ark:/48223/pf0000381137) — Executive Summary (2021)
 
