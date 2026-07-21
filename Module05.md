@@ -49,9 +49,13 @@ your annotations feed directly into the task templates below.
 **Guided reading questions — annotate answers as you go:** <br>
 * **Q1:** The NIST AI RMF organizes risk management into four functions: GOVERN, MAP, MEASURE, MANAGE. What does each function cover, and what happens in an organization that has only implemented GOVERN (written policies) without MAP or MEASURE?
 
-    * ANSWER: GOVERN establishes a culture of risk management providing the structures, policies, and priorities that infuse the remaining functions. MAP provides context by identifying the system's intended purpose, potential positive and negative impacts, and limitations within a specific setting. MEASURE uses both qualitative and quantitative tools to analyze and track AI risk and trustworthiness. MANAGE prioritizes and responds to risks based on findings from MAP and MEASURE and allocates resources to minimize harm.
+    * ANSWER:
+        * GOVERN establishes a culture of risk management providing the structures, policies, and priorities that infuse the remaining functions.
+        * MAP provides context by identifying the system's intended purpose, potential positive and negative impacts, and limitations within a specific setting.
+        * MEASURE uses both qualitative and quantitative tools to analyze and track AI risk and trustworthiness.
+        * MANAGE prioritizes and responds to risks based on findings from MAP and MEASURE and allocates resources to minimize harm.
 
-    test text placement.
+        * test text placement.
 
 * **Q2:** NIST lists seven trustworthiness properties for AI systems. Which three are most relevant to AI used in student-facing services at a university, and why?
 
