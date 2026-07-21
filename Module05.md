@@ -133,7 +133,7 @@ institution's current AI guidance?
 
 * **Q4:** UNESCO calls for 'meaningful human oversight' of AI systems as a core principle. What does 'meaningful' oversight require in a university context — what mechanisms would make oversight more than a formality?
 
-    * ANSWER: 
+    * ANSWER: This would require technical and institutional design considerations and a framework to follow. This may also require an AI Ethics Officer to lead and engage with others who serve as AI conduits (or champions) within their respective departments. Documented experiences with AI and challenges to AI systems must happen over a given period of time. These experiences must be reviewed and determine if they fall in line with what the university’s acceptable use policy for AI allows. It must also inform future policy to remain up to date as AI evolves and therefore our engagement with AI evolves.
 
 
 **Key terms — write your own definition after reading:** <br>
