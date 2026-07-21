@@ -66,7 +66,7 @@ your annotations feed directly into the task templates below.
 
 * **Q3:** The NIST framework is 'voluntary' in the U.S. context — there is no current federal law requiring its adoption. What incentive structures (accreditation, grant requirements, litigation risk) might effectively make it de facto mandatory for research universities?
 
-    * ANSWER:
+    * ANSWER: Federal agencies may make this a requirement of grants as a condition for research funding. Universities also use third-party tools that are integrated into internal systems and the standards could be used to manage supply chain issues. From a litigation standpoint, adopting the AI RMF demonstrates professional responsibility and commitment to harm reduction. It is also evidence of due diligence to remain compliant and manage risk.
 
 * **Q4:** How does the NIST AI RMF's definition of 'AI risk' compare to the way your institution currently discusses AI risk in its communications or policies? What risk categories does your institution address? What does it miss?
 
