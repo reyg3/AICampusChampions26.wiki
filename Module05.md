@@ -122,15 +122,18 @@ institution's current AI guidance?
 
 * **Q2:** UNESCO grounds its framework in human rights law rather than technical risk management. How does this rights-based framing change the governance questions a university would need to ask before deploying an AI system in student advising?
 
-    * ANSWER: 
+    * ANSWER: There are a number of considerations to be had. First, does the system objectify the student or undermine equal worth during advising. Does the system also support the student's decision-making or does it goes against their special sense of experience or agency. Last, if a student is negatively impacted by an AI-driven advising decision, what rights does a student have to remedy a bad AI decision. Does this challenge by the student make the AI system aware of the discrepancy and is it incorporated in further training data.
 
 * **Q3:** Compare UNESCO's list of core values with NIST's trustworthiness properties. What does UNESCO address that NIST does not? What does NIST address that UNESCO treats only implicitly?
 
     * ANSWER:
+        * UNESCO includes environmental and ecosystem flourishing and living in peaceful, just and interconnected societies as foundational values. Heavy influence is placed on gender equality and international solidarity to bridge digital divides between advanced and developing nations.
+
+        * NIST has a more technical approach with a focus on being valid and reliable, resilient, and secure. UNESCO mentions safety and security and sound scientific research but it treats technical robustness more as a means to ensure accountability and responsibility for human rights rather than as a standalone technical goal.
 
 * **Q4:** UNESCO calls for 'meaningful human oversight' of AI systems as a core principle. What does 'meaningful' oversight require in a university context — what mechanisms would make oversight more than a formality?
 
-    * ANSWER:
+    * ANSWER: 
 
 
 **Key terms — write your own definition after reading:** <br>
