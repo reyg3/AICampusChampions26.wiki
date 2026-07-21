@@ -55,11 +55,11 @@ your annotations feed directly into the task templates below.
         * MEASURE uses both qualitative and quantitative tools to analyze and track AI risk and trustworthiness.
         * MANAGE prioritizes and responds to risks based on findings from MAP and MEASURE and allocates resources to minimize harm.
 
-        * test text placement.
+        * If an organization only implements GOVERN, it loses contextual awareness and empirical data necessary to act and adjust for risk and understand if systems are performing fair and reliably.
 
 * **Q2:** NIST lists seven trustworthiness properties for AI systems. Which three are most relevant to AI used in student-facing services at a university, and why?
 
-    * ANSWER:
+    * ANSWER: 
 
 * **Q3:** The NIST framework is 'voluntary' in the U.S. context — there is no current federal law requiring its adoption. What incentive structures (accreditation, grant requirements, litigation risk) might effectively make it de facto mandatory for research universities?
 
