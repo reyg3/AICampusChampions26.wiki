@@ -122,7 +122,7 @@ institution's current AI guidance?
 
 * **Q2:** UNESCO grounds its framework in human rights law rather than technical risk management. How does this rights-based framing change the governance questions a university would need to ask before deploying an AI system in student advising?
 
-    * ANSWER:
+    * ANSWER: 
 
 * **Q3:** Compare UNESCO's list of core values with NIST's trustworthiness properties. What does UNESCO address that NIST does not? What does NIST address that UNESCO treats only implicitly?
 
