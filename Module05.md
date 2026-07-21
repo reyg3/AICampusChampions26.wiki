@@ -70,17 +70,17 @@ your annotations feed directly into the task templates below.
 
 * **Q4:** How does the NIST AI RMF's definition of 'AI risk' compare to the way your institution currently discusses AI risk in its communications or policies? What risk categories does your institution address? What does it miss?
 
-    * ANSWER: NIST AI RMF defines risk as the composit of an event’s probability and the magnitude of it’s consiquences. AI is socio-technical and risk can emerge from the intersection of  technical systems, human behavior, and social contexts. The university addresses risk from a mostly academic standpoint to include academic integrity, legal compliance, and ethical responsibility.
+    * ANSWER: NIST AI RMF defines risk as the composite of an event’s probability and the magnitude of it’s consequences. AI is socio-technical and risk can emerge from the intersection of  technical systems, human behavior, and social contexts. The university addresses risk from a mostly academic standpoint to include academic integrity, legal compliance, and ethical responsibility.
 
    * Risk categories addressed:
         * Accountable and Transparent: Red-Yellow-Green model requiring instructors to clearly communicate AI expectations in syllabi and students to disclose AI use.
         * Privace-Enhanced: Focus placed on information security and data use. Providing guidelines to protect sensitive institutional and personal data.
-        * Fair: The universitiy identifies algorithmic bias and inaccuracies.
+        * Fair: The university identifies algorithmic bias and inaccuracies.
         * Safe and Secure: There is specialized guidance for AI in healthcare and information security guidelines for contract vendors.
 
     * Risk categories missed:
         * Positive Risk and Opportunity Management: The use of risk management to maximize positive impacts and identify beneficial opportunities.
-        * Environmental and Planetary Impacts: The direct NIST guielines are not present or apparent.
+        * Environmental and Planetary Impacts: The direct NIST guidelines are not present or apparent.
         * Systemic Socia-Technical Harms: The university has a focus on the campus ecosystem such as student learning outcomes and data security.
         * Formal Measurements and Tolerance: NIST mentions measuring risk both quantitative and qualitative to define risk tolerance. The university is mostly rule-based such as the Code of Academic Integrity.
 
@@ -88,7 +88,7 @@ your annotations feed directly into the task templates below.
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition (in your own words) |
 | :-- | :-- |
-| **AI RMF Core functions <br> (GOVERN, MAP, MEASURE, MANAGE)** | Core high level functions that organize AI risk managemnt activities throughout the system lifecycle |
+| **AI RMF Core functions <br> (GOVERN, MAP, MEASURE, MANAGE)** | Core high level functions that organize AI risk management activities throughout the system lifecycle |
 | **AI trustworthiness properties** | Seven socio-technical characteristics that reduce the probability and magnitude of negative consequences. |
 | **AI actor** | Actors are the individuals and organizations that play an active role in the AI system lifecycle. This includes those who design, develop, deploy, and operate AI systems as well as those who provide data or conduct evaluations. |
 |**Risk management** | In the context of AI, it’s the path to minimize potential negative impacts while providing opportunities to maximize positive impacts. |
@@ -117,9 +117,21 @@ institution's current AI guidance?
 
 **Guided reading questions — annotate answers as you go:** <br>
 * **Q1:** The UNESCO Recommendation is legally non-binding but was adopted unanimously by 193 member states. What does this status imply for its authority relative to the EU AI Act (legally binding) and the NIST AI RMF (voluntary U.S. framework)?
+
+    * ANSWER: The agreements authority stems from being unanimously adopted global normative instrument for AI. Unlike the legally binding EU AI Act, UNESCO lacks enforcement mechanisms but it does provide a framework that can be used to satisfy regulation. The NIST AI RMF is a voluntary technical framework focused specifically on US AI efforts.
+
 * **Q2:** UNESCO grounds its framework in human rights law rather than technical risk management. How does this rights-based framing change the governance questions a university would need to ask before deploying an AI system in student advising?
+
+    * ANSWER:
+
 * **Q3:** Compare UNESCO's list of core values with NIST's trustworthiness properties. What does UNESCO address that NIST does not? What does NIST address that UNESCO treats only implicitly?
+
+    * ANSWER:
+
 * **Q4:** UNESCO calls for 'meaningful human oversight' of AI systems as a core principle. What does 'meaningful' oversight require in a university context — what mechanisms would make oversight more than a formality?
+
+    * ANSWER:
+
 
 **Key terms — write your own definition after reading:** <br>
 
