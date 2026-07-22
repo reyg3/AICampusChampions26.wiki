@@ -309,42 +309,31 @@ bodies.</td>
 **Position Paper Structured Outline:** <br>
 | Policy question selected (circle): (A) Student disclosure, (B) AI authorship , (C) Vendor restrictions |
 | :-- |
-| <br> |
+| (C) Vendor Restrictions |
 
 | OPENING SENTENCE — your position (falsifiable claim): |
 | :-- |
-| <br> |
-| <br> |
+| Universities must mandate that faculty only use institutionally vetted AI vendors for tasks involving student data to ensure compliance with legal privacy frameworks and mitigate non-obvious systemic risks. |
 
 | EVIDENCE BLOCK 1 — source + specific finding supporting your position: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| The Stanford report on foundation models (Source 1) notes that these systems often act as a "single point of failure" for data privacy because providers require sensitive information to be uploaded to their servers for inference. This architecture means faculty cannot individually guarantee that student data will not be memorized or leaked by the model. |
 
 | EVIDENCE BLOCK 2 — second source + different type of support: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| Furthermore, the NIST Artificial Intelligence Risk Management Framework (Source 5) establishes that responsible AI use requires formal organizational governance (GOVERN 6.1). This policy framework emphasizes that institutions must centrally manage third-party risks like the "complex attack surface" of unvetted systems that operate outside local security controls. |
 
 | STRONGEST COUNTERARGUMENT (steel-man the opposing view): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| Critics contend that such restrictions stifle essential pedagogical innovation, arguing that faculty must have the freedom to experiment with the newest tools on the "jagged technological frontier" to effectively prepare students for an AI-transformed labor market. They maintain that centralized university vetting is too slow for the rapid pace of AI advancement, forcing students to rely on outdated models while peers at less restrictive institutions gain competitive advantages. |
 
 | REBUTTAL — why your position is more defensible despite the counterargument: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| However, the "jagged frontier" research (Source 10) actually reinforces the need for restriction, as even specialized professionals often cannot predict when a model will fail on tasks outside its current capabilities, such as leaking private data. The university’s duty to protect student privacy—aligned with the Belmont Report’s principle of "respect for persons"—must take precedence over individual faculty experimentation. Strict protocols ensure that innovation occurs within a secure, accountable ecosystem rather than through risky, ad-hoc adoption. |
 
 | CLOSING SENTENCE — restate position in light of your argument: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| Because the systemic risks of data leakage and non-transparent third-party governance are beyond the capacity of individual faculty to manage, universities must prioritize strict vendor restrictions to safeguard student rights. |
 
 | Guidance Hints |
 | :-- |
