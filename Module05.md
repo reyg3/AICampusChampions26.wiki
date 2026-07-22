@@ -366,49 +366,43 @@ with your supervisor or committee.</td>
 9. Review Date: Set a specific date no more than 12 months from the effective date.
 
 **Unit AI Acceptable Use Guideline Template:** <br> 
-|  UNIT/COURSE/TEAM NAME: ___________________ EFFECTIVE DATE: ___________ |
+|  UNIT/COURSE/TEAM NAME: <u>Technical R&D and Mentorship</u> EFFECTIVE DATE: <u>July 21, 2026</u> |
 | :-- |
 | <br> |
 
 | PURPOSE (1–2 sentences — why this guideline is needed for this specific unit): |
 | :-- |
-| <br> |
-| <br> |
+| This guideline provides a framework for integrating AI into Technical R&D to maximize productivity in document review while strictly managing risks related to data sensitivity and academic integrity. |
 
 
 | SCOPE (who is covered — be specific about roles and activities):|
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| This policy applies to all faculty mentors, technical professional staff, and students engaged in technical evaluation, hardware development, and code reviews. |
 
 | KEY DEFINITIONS • AI-generated content: • AI-assisted content: • Approved AI tool (for this unit): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| AI-generated content: Substance created predominantly by AI with minimal human intervention, such as automated raw summaries. |
+| AI-assisted content: Human-directed work where AI supports specific steps like brainstorming or debugging. |
+| Approved AI tool: Institutional Claude (enterprise platform) or offline/local Ollama instances for higher sensitivity data. |
 
 | PERMITTED USES (3–4 specific acceptable use cases with brief rationale): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| 1. Summarizing lengthy student reports to identify technical gaps for human review. |
+| 2. Drafting mentor discussion guides and "talking points". |
+| 3. Researching open-source components to prevent vendor lock-in. |
 
 | RESTRICTED USES (3–4 specific restrictions — reference risk category, not tool brands):|
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| 1. Inputting Student PII or FERPA data into non-enterprise/public tools (Data Privacy). |
+| 2. Making high-stakes grading decisions without independent human verification (Accountability). |
+| 3. Direct use of AI-generated code in production without peer review (Security). |
 
 | DISCLOSURE REQUIREMENTS (when, how, to whom — be actionable): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| Any AI-augmented output, including project summaries or handouts, must be explicitly disclosed to collaborators and students via a standardized header or footnote. |
 
-| REVIEW DATE: _______________ (must be within 12 months of effective date) OWNER OF THIS <br> GUIDELINE (role, not person's name):|
+| REVIEW DATE: <u>July 21, 2027</u> (must be within 12 months of effective date) OWNER OF THIS <br> GUIDELINE (role, not person's name): <u>Director, Technology and R&D Engineering</u>|
 | :-- |
-| <br> |
 | <br> |
 
 | Guidance Hints |
