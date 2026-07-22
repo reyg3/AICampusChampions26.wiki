@@ -366,7 +366,8 @@ with your supervisor or committee.</td>
 9. Review Date: Set a specific date no more than 12 months from the effective date.
 
 **Unit AI Acceptable Use Guideline Template:** <br> 
-|  UNIT/COURSE/TEAM NAME: <u>Technical R&D and Mentorship</u> EFFECTIVE DATE: <u>July 21, 2026</u> |
+|  UNIT/COURSE/TEAM NAME: <u>Technical R&D and Mentorship</u> |
+| EFFECTIVE DATE: <u>July 21, 2026</u> |
 | :-- |
 | <br> |
 
