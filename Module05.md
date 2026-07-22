@@ -317,11 +317,11 @@ bodies.</td>
 
 | EVIDENCE BLOCK 1 — source + specific finding supporting your position: |
 | :-- |
-| The Stanford report on foundation models (Source 1) notes that these systems often act as a "single point of failure" for data privacy because providers require sensitive information to be uploaded to their servers for inference. This architecture means faculty cannot individually guarantee that student data will not be memorized or leaked by the model. |
+| The Stanford report on foundation models notes that these systems often act as a "single point of failure" for data privacy because providers require sensitive information to be uploaded to their servers for inference. This architecture means faculty cannot individually guarantee that student data will not be memorized or leaked by the model. |
 
 | EVIDENCE BLOCK 2 — second source + different type of support: |
 | :-- |
-| Furthermore, the NIST Artificial Intelligence Risk Management Framework (Source 5) establishes that responsible AI use requires formal organizational governance (GOVERN 6.1). This policy framework emphasizes that institutions must centrally manage third-party risks like the "complex attack surface" of unvetted systems that operate outside local security controls. |
+| Furthermore, the NIST Artificial Intelligence Risk Management Framework establishes that responsible AI use requires formal organizational governance. This policy framework emphasizes that institutions must centrally manage third-party risks like the "complex attack surface" of unvetted systems that operate outside local security controls. |
 
 | STRONGEST COUNTERARGUMENT (steel-man the opposing view): |
 | :-- |
@@ -329,7 +329,7 @@ bodies.</td>
 
 | REBUTTAL — why your position is more defensible despite the counterargument: |
 | :-- |
-| However, the "jagged frontier" research (Source 10) actually reinforces the need for restriction, as even specialized professionals often cannot predict when a model will fail on tasks outside its current capabilities, such as leaking private data. The university’s duty to protect student privacy—aligned with the Belmont Report’s principle of "respect for persons"—must take precedence over individual faculty experimentation. Strict protocols ensure that innovation occurs within a secure, accountable ecosystem rather than through risky, ad-hoc adoption. |
+| However, the "jagged frontier" research actually reinforces the need for restriction, as even specialized professionals often cannot predict when a model will fail on tasks outside its current capabilities, such as leaking private data. The university’s duty to protect student privacy—aligned with the Belmont Report’s principle of "respect for persons"—must take precedence over individual faculty experimentation. Strict protocols ensure that innovation occurs within a secure, accountable ecosystem rather than through risky, ad-hoc adoption. |
 
 | CLOSING SENTENCE — restate position in light of your argument: |
 | :-- |
