@@ -76,12 +76,12 @@ CoP rather than just a network?
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition (in your own words) |
 | :-- | :-- |
-| **Community of practice** | | 
-| **Domain (CoP)** |  |
-| **Community (CoP)** |   |
-| **Practice (CoP)** |  |
-| **Knowledge stewardship** | |
-| **Legitimate peripheral <br> participation** |  |
+| **Community of practice** | A voluntary and organic set of human interactions that thrives on consistent engagement or 'aliveness' of a shared desire to develop and share knowledge. | 
+| **Domain (CoP)** | The shared area of interest that gives a community its identity and focus. |
+| **Community (CoP)** | Humans engaging through social interactions and relationship building in public and private spaces. |
+| **Practice (CoP)** | The shared tools, techniques, and logic members develop to solve a common problem. |
+| **Knowledge stewardship** | The act of cultivating and long-term maintenance of a body of knowledge to ensure its relevancy within an organization. |
+| **Legitimate peripheral <br> participation** | Members who participate and operate in the outer circle who gain insights from observing discussions while also providing unique perspectives that might not be typically discussed by those in the inner circle. |
 
 
 ### Reading 2: [A revision of Bloom's taxonomy: An overview](https://www.ou.edu/content/dam/assessment/docs/Theory%20Into%20Practice.pdf) (Krathwohl, 2002)
