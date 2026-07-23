@@ -104,6 +104,7 @@ CoP rather than just a network?
 *  **Q1:** Map the six workshop modules to the six levels of Bloom's Revised Taxonomy. For each module, identify the primary cognitive process level targeted and one learning objective verb from that module that matches the taxonomy's recommended verbs.
 
     * ANSWERS:
+        | Module | Primary Cognitive Process Level | Learning Objective Verb | &nbsp; |
         | :-- | :-- | :-- |
         | Module01 | Understand (2.0) | Summarizing 2.4 | &nbsp; |
         * Module02: 
