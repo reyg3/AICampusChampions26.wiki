@@ -102,9 +102,28 @@ CoP rather than just a network?
 
 **Guided reading questions — annotate answers as you go:** <br>
 *  **Q1:** Map the six workshop modules to the six levels of Bloom's Revised Taxonomy. For each module, identify the primary cognitive process level targeted and one learning objective verb from that module that matches the taxonomy's recommended verbs.
+
+    * ANSWERS:
+        | :-- | :-- | :-- |
+        | Module01 | Understand (2.0) | Summarizing 2.4 | &nbsp; |
+        * Module02: 
+        * Module03: 
+        * Module04: 
+        * Module05: 
+        * Module06: 
+
 * **Q2:** The original Bloom's taxonomy (Bloom, 1956) used nouns (Knowledge, Comprehension, Application...); Anderson & Krathwohl revised it to use verbs (Remember, Understand, Apply...). Why does the verb formulation produce more measurable learning objectives?
+
+    * ANSWERS:
+
 * **Q3:** Anderson & Krathwohl add a fourth knowledge type — Metacognitive Knowledge — to the three in Bloom's original (Factual, Conceptual, Procedural). What is metacognitive knowledge? Give one example of a learning outcome in your professional domain that targets metacognitive knowledge.
+
+    * ANSWERS:
+
 * **Q4:** When designing an AI literacy learning experience for your colleagues, at which Bloom's level would you start — and why? What evidence from this workshop's design would you cite to justify your choice?
+
+    * ANSWERS:
+
 
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition (in yopur own words) |
