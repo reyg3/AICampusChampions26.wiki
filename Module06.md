@@ -70,7 +70,7 @@ CoP rather than just a network?
 
 * **Q4:** Wenger et al. identify 'knowledge stewarding' as a key CoP function — the active curation and sharing of the community's knowledge. What knowledge management structures (shared resources, meeting rhythms, documentation practices) would an AI Campus Champion network need to function as a genuine CoP?
 
-    * ANSWER: Centralized information repository / knowledge base
+    * ANSWER: A typical response to a question like this would be a structure and services designed to store artifacts. Where the true solution is around capturing reasoning and stewarding discussions among members. While data stores will eventually be a factor and provide tangible evidence of progress to leaders, the true value is the process that helped derive the content of those documents or artifacts stored for later reference. Regular interval discussions in open and private spaces that include folks from the outside/peripheral circle will provide a full view and context of opinion and concern for given topics.
 
 
 **Key terms — write your own definition after reading:** <br>
