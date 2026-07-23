@@ -52,11 +52,26 @@ CoP rather than just a network?
 
 **Guided reading questions — annotate answers as you go:** <br>
 * **Q1:** What are the three structural elements of a community of practice? Using these three elements, describe whether the AI Campus Champions workshop cohort currently meets the definition of a CoP — or falls short on one or more elements.
-* **Q2:** Wenger et al. distinguish between 'core members' (active contributors), 'active members' (regular participants), and 'peripheral members' (observers). How should an AI Campus Champion initiative accommodate all three participation levels without requiring
-everyone to become a core member?
-* **Q3:** The book argues that CoPs cannot be mandated — they must be cultivated. What are the implications for how an AI Campus Champion at a university should propose an AI literacy initiative to leadership? What language would create space for cultivation rather than
-imposing a mandate?
+
+    * ANSWER: The three structural elements of a community are as follows:
+        * Domain: The shared area of knowledge or concern giving the community identity.
+        * Community: Social fabric of relationships that is sustained trough member participation in public and private spaces.
+        * Practice: The shared repertoire of tools used, stories, and approaches.
+
+        * The AI Campus Champions workshop mostly meets the definition of a CoP. We have community and there were chats in the last meeting about continuing to meet beyond the end of the structured instruction period. We meet Practice as we've demonstrated through the assignments and discussions we've had. Domain for a group like this is a little broad in my opinion. We all come from different organizations across campus all with differing needs for responsible AI implementation. My specific needs are more research focused while others are student or instruction focused. Having discussions around AI in general I don't think satisfies the Domain definition fully.
+
+* **Q2:** Wenger et al. distinguish between 'core members' (active contributors), 'active members' (regular participants), and 'peripheral members' (observers). How should an AI Campus Champion initiative accommodate all three participation levels without requiring everyone to become a core member?
+
+    * ANSWER: I think this has been implemented well but was somewhat dense. I mostly have fallen into the peripheral group for this 6 week period due to time constraints. What put me in that category is the amount of work required per week. I needed much more time to complete the readings and assignments than the estimated completion times listed. I also have small children at home who require my time. I would gladly participate over a 12-week period at half the work each week. That would allow me time to focus more on assignments and better comprehend what is being covered.
+
+* **Q3:** The book argues that CoPs cannot be mandated — they must be cultivated. What are the implications for how an AI Campus Champion at a university should propose an AI literacy initiative to leadership? What language would create space for cultivation rather than imposing a mandate?
+
+    * ANSWER: 
+
 * **Q4:** Wenger et al. identify 'knowledge stewarding' as a key CoP function — the active curation and sharing of the community's knowledge. What knowledge management structures (shared resources, meeting rhythms, documentation practices) would an AI Campus Champion network need to function as a genuine CoP?
+
+    * ANSWER: 
+
 
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition (in your own words) |
