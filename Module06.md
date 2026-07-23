@@ -66,7 +66,7 @@ CoP rather than just a network?
 
 * **Q3:** The book argues that CoPs cannot be mandated — they must be cultivated. What are the implications for how an AI Campus Champion at a university should propose an AI literacy initiative to leadership? What language would create space for cultivation rather than imposing a mandate?
 
-    * ANSWER: 
+    * ANSWER: I think showing a demonstrated ability to convene and produce recommendations or outcomes from a sample CoP can show its potential impact. Allowing leadership to steer focus (to some extent) will help with buy in at various levels. This inaugural AI Campus Champions cohort could help lay that foundation through recommendations and individual unit adoption of ideas/policies derived from our learning in the program.
 
 * **Q4:** Wenger et al. identify 'knowledge stewarding' as a key CoP function — the active curation and sharing of the community's knowledge. What knowledge management structures (shared resources, meeting rhythms, documentation practices) would an AI Campus Champion network need to function as a genuine CoP?
 
