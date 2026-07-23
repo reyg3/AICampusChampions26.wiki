@@ -105,14 +105,14 @@ CoP rather than just a network?
 
     * ANSWERS:
 
-        | Module | Primary Cognitive Process Level | Learning Objective Verb | &nbsp; |
-        | :-- | :-- | :-- | :-- |
-        | 01 | Understand (2.0) | Summarizing (2.4) | &nbsp; |
-        | 02 | Apply (3.0) | Implementing (3.2) | &nbsp; |
-        | 03 | Apply (3.0) | Executing (3.1) | &nbsp; |
-        | 04 | Analyze (4.0) | Differentiating (4.1) | &nbsp; |
-        | 05 | Evaluate (5.0) | Critiquing (5.2) | &nbsp; |
-        | 06 | Create (6.0) | Planning (6.2) | &nbsp; |
+        | Module | Primary Cognitive Process Level | Learning Objective Verb | Module Tasks |
+        | -:- | :-- | :-- | :-- |
+        | 01 | Understand (2.0) | Summarizing (2.4) | Reading and summarizing text |
+        | 02 | Apply (3.0) | Implementing (3.2) | Prompt engineering lab required refinement through iterations |
+        | 03 | Apply (3.0) | Executing (3.1) | Completing tasks using chosen AI tool |
+        | 04 | Analyze (4.0) | Differentiating (4.1) | Distinguishing types of algorithmic bias |
+        | 05 | Evaluate (5.0) | Critiquing (5.2) | Evaluating peer institutions |
+        | 06 | Create (6.0) | Planning (6.2) | Formulating and 90-day actionable plan |
 
 * **Q2:** The original Bloom's taxonomy (Bloom, 1956) used nouns (Knowledge, Comprehension, Application...); Anderson & Krathwohl revised it to use verbs (Remember, Understand, Apply...). Why does the verb formulation produce more measurable learning objectives?
 
