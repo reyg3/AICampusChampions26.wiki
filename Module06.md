@@ -106,7 +106,7 @@ CoP rather than just a network?
     * ANSWERS:
 
         | Module | Primary Cognitive Process Level | Learning Objective Verb | Module Tasks |
-        | -:- | :-- | :-- | :-- |
+        | :-: | :-- | :-- | :-- |
         | 01 | Understand (2.0) | Summarizing (2.4) | Reading and summarizing text |
         | 02 | Apply (3.0) | Implementing (3.2) | Prompt engineering lab required refinement through iterations |
         | 03 | Apply (3.0) | Executing (3.1) | Completing tasks using chosen AI tool |
