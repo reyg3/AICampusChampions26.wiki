@@ -124,18 +124,18 @@ CoP rather than just a network?
 
 * **Q4:** When designing an AI literacy learning experience for your colleagues, at which Bloom's level would you start — and why? What evidence from this workshop's design would you cite to justify your choice?
 
-    * ANSWERS:
+    * ANSWERS: I would start with the Understand level. This level allows researchers to build a conceptual foundation and base AI literacy. That serves as the prerequisite hierarchy and base taxonomy structure to then support more advanced topics and their application in environmental technical research solutions. The AI Campus Champions coursework is a testament to that process through foundational progression and adding more advanced topics and learning techniques as we've progressed.
 
 
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition (in yopur own words) |
 | :-- | :-- |
-| **Cognitive process dimension** | | 
-| **Knowledge dimension** | |
-| **Learning objective verb** | |
-| **Metacognitive knowledge** |  |
-| **Bloom's Revised Taxonomy** | |
-| **Measurable learning objective** |  |
+| **Cognitive process dimension** | The taxonomy that describes the specific mental action or verb a student users to engage with instructional content. (Remember, Understand, Apply, Analyze, Evaluate, and Create) | 
+| **Knowledge dimension** | The taxonomy that defines the subject matter content or noun that is the focus of the learning goal. (Factual, Conceptual, Procedural, and Metacognitive) |
+| **Learning objective verb** | The educational goal that specifies the observable cognitive process a student must perform to demonstrate their learning. |
+| **Metacognitive knowledge** | The type of knowledge that involves an individual's awareness of their own thinking and general understanding of how cognitive processes work. |
+| **Bloom's Revised Taxonomy** | The two-dimensional system for organizing educational objectives that cross references what a student knows and what they can do with that knowledge. |
+| **Measurable learning objective** | An educational goal that defines a target outcome by combining a specific cognitive action with a subject matter. |
 
 
 
