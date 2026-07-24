@@ -173,15 +173,14 @@ version you could say in 30 seconds to a provost in an elevator.
 **AI Adoption Initiative Design Canvas — complete all seven sections:**
 | SECTION 1 — PROBLEM STATEMENT (50 words max — be specific about the gap, the <br> population, and the scale): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| This specifically addresses the need to review and assess the work that has been completed as part of the engineering college's sr. engineering design day projects. This aids researchers who serve as mentors to the students in the review and evaluation of the work that has been completed and what next steps should be pursued. This is done by having AI provide specific areas to review that might be incomplete or problematic in the future and provide talking points based on its findings. |
 
 | SECTION 2 — TARGET AUDIENCE Role(s):, AI fluency (1–5):,  What they need:,  Key concern <br> they have: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| Target Audience: Faculty and Staff Researchers |
+| AI Fluency: 2-3 |
+| Needs: A streamlined and automated review process to provide them areas to focus on when given lengthy technical reports. |
+| Concerns: The credibility of the AI generated reviews. This can be alleviated through human intervention in the AI review process (CoT). |
 
 | SECTION 3 — AI TOOLS AND APPROACH Tool,  Modality,  Rationale,  Data sensitivity, <br> Institutionally approved? Y/N/Pending: |
 | :-- |
