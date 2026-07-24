@@ -189,10 +189,9 @@ version you could say in 30 seconds to a provost in an elevator.
 
 | SECTION 4 — ETHICAL SAFEGUARDS Risk, Safeguard mechanism,  Responsible party: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| Since this is AI assessing technical work/documentation our risk is mostly around use and data provided. |
+| Privacy Violations: Some projects may require the use of protected, regulated, or confidential data. A safeguard is policy education on what is safe and not safe to share. It is the responsibility of the researchers and students to ensure what they are providing models is safe to do so. |
+| Intentional Misuse: Policies in place around AI use and disclosure of AI use should be in place. It is the responsibility of the model users to ensure they are using AI with best practices in mind. |
 
 | SECTION 5 — EQUITY CONSIDERATIONS - Population 1 who may benefit less or face higher <br> barriers, Adjustment: Population 2,  Adjustment: |
 | :-- |
