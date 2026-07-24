@@ -120,7 +120,7 @@ CoP rather than just a network?
 
 * **Q3:** Anderson & Krathwohl add a fourth knowledge type — Metacognitive Knowledge — to the three in Bloom's original (Factual, Conceptual, Procedural). What is metacognitive knowledge? Give one example of a learning outcome in your professional domain that targets metacognitive knowledge.
 
-    * ANSWERS: Metacognitive knowledge 
+    * ANSWERS: Metacognitive knowledge is the awareness and thought of one's cognition. It's to recognize that learning is not just about subject matter, but an understanding of how one thinks and operates. In my domain we frequently evaluate and reevaluate our process workflows from our past experiences. It's not just what we did and what worked or didn't, it's how we did it and what thought process was involved in that decision making.
 
 * **Q4:** When designing an AI literacy learning experience for your colleagues, at which Bloom's level would you start — and why? What evidence from this workshop's design would you cite to justify your choice?
 
