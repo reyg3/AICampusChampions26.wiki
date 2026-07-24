@@ -116,11 +116,11 @@ CoP rather than just a network?
 
 * **Q2:** The original Bloom's taxonomy (Bloom, 1956) used nouns (Knowledge, Comprehension, Application...); Anderson & Krathwohl revised it to use verbs (Remember, Understand, Apply...). Why does the verb formulation produce more measurable learning objectives?
 
-    * ANSWERS:
+    * ANSWERS: The revised taxonomy produces more measurable learning objectives because it aligns the framework with the natural structure of educational goals. They define what a student is expected to do with specific content.
 
 * **Q3:** Anderson & Krathwohl add a fourth knowledge type — Metacognitive Knowledge — to the three in Bloom's original (Factual, Conceptual, Procedural). What is metacognitive knowledge? Give one example of a learning outcome in your professional domain that targets metacognitive knowledge.
 
-    * ANSWERS:
+    * ANSWERS: Metacognitive knowledge 
 
 * **Q4:** When designing an AI literacy learning experience for your colleagues, at which Bloom's level would you start — and why? What evidence from this workshop's design would you cite to justify your choice?
 
