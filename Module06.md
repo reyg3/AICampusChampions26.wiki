@@ -184,10 +184,8 @@ version you could say in 30 seconds to a provost in an elevator.
 
 | SECTION 3 — AI TOOLS AND APPROACH Tool,  Modality,  Rationale,  Data sensitivity, <br> Institutionally approved? Y/N/Pending: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| The initial tool is Claude using CoT. I've had good experiences using Claude over tools like Gemini because the output has been more accurate and meaningful for the tasks I've provided to it. Our data sensitivity is low since these are projects designed to be scaled and usually open-sourced. Claude is approved via the UA GenAI platform. |
+| Another tool I've been thinking about is GitHub Copilot. Copilot is native to the GitHub platform which is where our code for these types of projects reside. I believe this would most likely be one-shot or no-shot interactions since Copilot performs automatic reviews of code bases. I'm not entirely sure if Copilot in GitHub is approved for campus use. Copilot within Microsoft products (which GitHub is) are listed on the Responsible AI website but that list excludes the mention of GitHub. |
 
 | SECTION 4 — ETHICAL SAFEGUARDS Risk, Safeguard mechanism,  Responsible party: |
 | :-- |
