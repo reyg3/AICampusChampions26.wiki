@@ -202,7 +202,7 @@ version you could say in 30 seconds to a provost in an elevator.
 | SECTION 6 — SUCCESS METRICS Metric,  How measured,  Timeline,  Minimum acceptable <br> threshold: |
 | :-- |
 | There are 2 success metrics I can think of. |
-| Student Success: This first metric is a check-in with the students' faculty advisors and is done through multiple check-in presentations throughout the year-long projects to ensure the students are on track. They are critiqued after each presentation and receive a grade based on how well they presented and if they met the milestones for that particular stage of the project. |
+| Student Success: This first metric is a check-in with the students' faculty advisors and is done through multiple check-in presentations throughout the year-long projects to ensure the students are on track. They are critiqued after each presentation and receive a grade based on how well they presented and if they met the milestones for that particular stage of the project. Timeline is are pre-set dates for group presentations. The minimum acceptable threshold is ensuring we hit on all points needing to be addressed for each presentation date. |
 | <br> |
 | <br> |
 
