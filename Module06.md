@@ -231,51 +231,38 @@ version you could say in 30 seconds to a provost in an elevator.
 
 
 **Communication Structure Template:** <br>
-| FORMAT: [ ] Email [ ] Brief [ ] Flyer,  RECIPIENT (role description): ___________________ |
+| FORMAT: [X] Email [ ] Brief [ ] Flyer,  RECIPIENT (role description): ___________________ |
 | :-- |
 | <br> |
 
 | HOOK — the problem my audience already feels (1–2 sentences, NO mention of AI yet): |
 | :-- |
-| <br> |
-| <br> |
+| Every year, faculty mentors are asked to review lengthy, technical Senior Design reports on tight timelines, often at multiple milestone checkpoints across two semesters. It's hard to give every team the same depth of feedback, and easy for gaps in a project to slip through until Design Day. |
  
 | INITIATIVE DESCRIPTION (3 sentences maximum — what, for whom, why now): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
- 
+| I'm piloting a review-support tool that reads a team's report and flags areas that look incomplete or problematic, then generates specific talking points a mentor can use in the next check-in. It's built for the mentors doing these reviews, and the mentor stays fully in control—the tool suggests, the human decides. I'd like to test it this coming year so we have real results before the next Design Day cycle. |
 
 | ANTICIPATED OBJECTION (the concern my audience is most likely to have): MY RESPONSE <br> (honest, not dismissive): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| **Objection:** Can I trust feedback that a machine generated? It might be inaccurate, generic, or miss the point of a technical project and that could mislead students or mentors. |
+| **My response:** That's the right concern, and it's why the tool never replaces the mentor's judgment it only surfaces areas to look at and drafts talking points the mentor reviews and edits before anything reaches a student. I'm using tools approved through the UA GenAI platform, and the data involved is low-sensitivity since these projects are built to be scaled and open-sourced. If the suggestions aren't useful, we'll see that quickly and adjust. |
 
 
 | CALL TO ACTION (specific, low-stakes, takes < 15 minutes for the recipient): |
 | :-- |
-| <br> |
-| <br> |
+| Could I get 15 minutes to walk you through one example—a past report run through the tool, so you can see exactly what kind of feedback it produces? I'll come to you; just point me to a time that works. |
 
-| FULL COMMUNICATION DRAFT (word count at end: ___ / 200–250): |
+| FULL COMMUNICATION DRAFT (word count at end: <u>233</u> / 200–250): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-
+| Subject: A quick idea to make Senior Design reviews easier this year |
+| Hi [Name], |
+| Every year, our faculty mentors are asked to review long, technical Senior Design reports on tight timelines—often at several milestone checkpoints across both semesters. It's genuinely hard to give every team the same depth of feedback, and gaps in a project can slip through until Design Day, when they're expensive to fix. |
+| I've been working on something I think could help, and I'd value your perspective on it. I'm piloting a review-support tool that reads a team's report, flags areas that look incomplete or problematic, and drafts specific talking points a mentor can bring into the next check-in. It's built for the mentors doing these reviews, and the mentor stays fully in control. The tool suggests, the human decides. |
+| I'll name the obvious concern up front: can you trust feedback a tool like this generates? That's exactly why it never replaces mentor judgment, it only surfaces things to look at, and the mentor reviews and edits everything before it reaches a student. I'm using tools approved through the UA GenAI platform, and the project data is low-sensitivity since these designs are meant to be scaled. |
+| Could I get 15 minutes to show you one example of a past report run through the tool, so you can see the actual output? I'll come to you; just point me to a time that works. |
+| Thanks for considering it, |
+| Rey Granillo |
 
 
 ### Task 3: Peer Initiative Review — Four-Dimension Rubric [30 min]
