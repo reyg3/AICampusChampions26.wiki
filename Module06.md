@@ -203,8 +203,7 @@ version you could say in 30 seconds to a provost in an elevator.
 | :-- |
 | There are 2 success metrics I can think of. |
 | Student Success: This first metric is a check-in with the students' faculty advisors and is done through multiple check-in presentations throughout the year-long projects to ensure the students are on track. They are critiqued after each presentation and receive a grade based on how well they presented and if they met the milestones for that particular stage of the project. Timeline is are pre-set dates for group presentations. The minimum acceptable threshold is ensuring we hit on all points needing to be addressed for each presentation date. |
-| End of Project / Final Review: This last metric  |
-| <br> |
+| End of Project / Final Review: This last metric is the final presentation (Design Day) students must complete along with a final report outlining the work and solution they've built. This will be the final measurement of the progression throughout the 2 semesters to determine if adjustments and recommendations made using an AI model were correct and/or implemented correctly. We can assume a minimal acceptable threshold for this metric will be a passing grade or a B or above grade earned by the students. |
 
 | SECTION 7 — ROLLOUT: FIRST THREE STEPS Step 1: What,  Who, Resource needed, By <br> when:,  Step 2: What, Who, Resource needed, By when:,  Step 3: What, Who, Resource needed, <br> By when: |
 | :-- |
