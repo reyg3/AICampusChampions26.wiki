@@ -195,10 +195,9 @@ version you could say in 30 seconds to a provost in an elevator.
 
 | SECTION 5 — EQUITY CONSIDERATIONS - Population 1 who may benefit less or face higher <br> barriers, Adjustment: Population 2,  Adjustment: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| I think my equity considerations are more on the barrier to entry side than the standard equity discussions and readings. |
+| Students: Overall, students would benefit the most since this will be more direct and guided feedback on the work they've completed and what is pending. One challenge they may face is the effective use of an AI tool to perform this assessment at key points during the project. As mentors for these students, and having engaged and work through offerings like the AI Campus Champions cohort, we can provide guided advice and direction to get the most out of an AI project assessment system. |
+| Mentors: Since this is a small user group for this AI system the other population would be mentors. Not all mentors will understand how to engage with an AI tool and guide it using CoT to obtain the most complete and useful output. The same adjustment here exists where I can discuss the AI Campus Champions course content with them and give the demonstrated example of how to most optimally engage with AI systems for reviews. |
 
 | SECTION 6 — SUCCESS METRICS Metric,  How measured,  Timeline,  Minimum acceptable <br> threshold: |
 | :-- |
