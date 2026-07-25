@@ -213,9 +213,7 @@ version you could say in 30 seconds to a provost in an elevator.
 
 | 30-SECOND ELEVATOR PITCH (50 words max — write it last): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| Senior Design mentors face lengthy technical reports with limited time. Our initiative uses Claude’s chain-of-thought reasoning to flag incomplete or problematic areas and generate targeted talking points—keeping faculty in control. The result: faster, more consistent, credible reviews that help engineering students strengthen their capstone projects before Design Day. |
 
 
 ### Task 2: Stakeholder Communication — One-Page Introduction [30 min]
