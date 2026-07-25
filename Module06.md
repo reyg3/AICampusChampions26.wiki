@@ -231,7 +231,7 @@ version you could say in 30 seconds to a provost in an elevator.
 
 
 **Communication Structure Template:** <br>
-| FORMAT: [X] Email [ ] Brief [ ] Flyer,  RECIPIENT (role description): ___________________ |
+| FORMAT: [X] Email [ ] Brief [ ] Flyer,  RECIPIENT (role description): <u>Sr. Engineering Design Day Coordinator</u> |
 | :-- |
 | <br> |
 
@@ -256,7 +256,7 @@ version you could say in 30 seconds to a provost in an elevator.
 | FULL COMMUNICATION DRAFT (word count at end: <u>233</u> / 200–250): |
 | :-- |
 | Subject: A quick idea to make Senior Design reviews easier this year |
-| Hi [Name], |
+| Hi [Sr. Design Day Coordinator], |
 | Every year, our faculty mentors are asked to review long, technical Senior Design reports on tight timelines—often at several milestone checkpoints across both semesters. It's genuinely hard to give every team the same depth of feedback, and gaps in a project can slip through until Design Day, when they're expensive to fix. |
 | I've been working on something I think could help, and I'd value your perspective on it. I'm piloting a review-support tool that reads a team's report, flags areas that look incomplete or problematic, and drafts specific talking points a mentor can bring into the next check-in. It's built for the mentors doing these reviews, and the mentor stays fully in control. The tool suggests, the human decides. |
 | I'll name the obvious concern up front: can you trust feedback a tool like this generates? That's exactly why it never replaces mentor judgment, it only surfaces things to look at, and the mentor reviews and edits everything before it reaches a student. I'm using tools approved through the UA GenAI platform, and the project data is low-sensitivity since these designs are meant to be scaled. |
