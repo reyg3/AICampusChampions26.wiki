@@ -207,12 +207,9 @@ version you could say in 30 seconds to a provost in an elevator.
 
 | SECTION 7 — ROLLOUT: FIRST THREE STEPS Step 1: What,  Who, Resource needed, By <br> when:,  Step 2: What, Who, Resource needed, By when:,  Step 3: What, Who, Resource needed, <br> By when: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| Derive an expert reviewer persona using AI: This is built by me using approved resources such as the universities GenAI platform or AWS Bedrock resources. The process for building this persona will include equitable and ethical safeguards to ensure there is minimal to no bias towards project types or students. This is built before the start of the fall semester when the project begin. |
+| Provide relevant training data: Aggregate past grades/scores, student majors participating on the project, presentation material, and cretiques recieved across various projects to use as training data. This will help develop baseline model functionality using historic data from projects of a similar type and theme (technology focused). This step is performed after the initial persona build. |
+| Testing: Similar to the way machine learning models operate, I’d like to spend the next fall and spring inputing data as training and validation data in an effort to help the model make more valid and meaningful recommendations. For example, if a particular focus area is recommended for the project and it’s shown to have an overall positive impact in grade, then those recommendations should be made if the model determines those are not present in the project. This type of training and rework would need to take place during a project and it’s various evaluation milestones. |
 
 | 30-SECOND ELEVATOR PITCH (50 words max — write it last): |
 | :-- |
