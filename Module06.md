@@ -338,16 +338,15 @@ version you could say in 30 seconds to a provost in an elevator.
 | :-- |
 | Action 1: Organize module notes and readings for reference during this 90-day plan execution. |
 | Action 2: Architect technical plan using Claude to develop technical documentation to digitize historic writren records. |
-| Collaborator: Elise Gornish |
+| Collaborator(s): Elise Gornish |
 | Barrier + Response: There are a number of historic written records location on Tumamoc. These will need to be digitized to be fed into the techical solution to digitize them. In response to this work, a student employee will be used to scan documents using a pre-defined set of scanning proceedures to ensure consistency in scanning process. |
 
 | DAYS 31–60 — Collaborative actions (require coordination with others): Action 1: , Action 2: , <br> Collaborator (named person): , Resource needed: ,  Barrier + Response: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| Action 1: Begin programatic implementation of AI assist tool build to process sample thermograph/historic record data.
+| Action 2: Begin scanning of historic records in a standardized and consistent format since consistency will be key especially when using vison models like OpenCV. |
+| Collaborator(s): Elise Gornish + Student employee|
+| Barrier + Response: I foresee comlications in the model development process and processing of sample historic data. With consistency in scanning, I can direct our solution to look within a specific area of the scan to gather relevant data. This can be done by indicating are by pixel dimmensions.|
 
 | DAYS 61–90 — Building actions (depend on Days 1–60 outcomes): Action 1: , Action 2: , <br> Collaborator (named person): , Resource needed: , Barrier + Response: |
 | :-- |
