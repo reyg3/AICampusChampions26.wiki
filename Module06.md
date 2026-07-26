@@ -350,16 +350,14 @@ version you could say in 30 seconds to a provost in an elevator.
 
 | DAYS 61–90 — Building actions (depend on Days 1–60 outcomes): Action 1: , Action 2: , <br> Collaborator (named person): , Resource needed: , Barrier + Response: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| Action 1: Create central image repository and categorize images by record type and year. |
+| Action 2: Feed the AI driven solution with sample data and assess changes necessary to increase accuracy of hand-written records. |
+| Collaborator(s): Student employee scanning thermographs/hand-written data. |
+| Barrier + Response: Lack of accuracy in OpenCV’s capabilities to gather readings. This will just require adjustments to OpenCV’s configuration and pixel dimmensional area provided to the system. |
 
 | ONE SENTENCE describing what you will have created, changed, or established by Day 90: |
 | :-- |
-| <br> |
-| <br> |
+| In addition to building an AI assisted solution for digitizing historic records, I hope to have a foudnational framework for implementing AI in future technical projects using the historic record digitization project as an example of its implementation. |
 
 | CONCEPT MAP REVISION NOTES — list the 5+ new nodes added and 3+ annotated <br> connections: |
 | :-- |
