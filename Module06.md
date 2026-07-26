@@ -336,11 +336,8 @@ version you could say in 30 seconds to a provost in an elevator.
 **90-Day AI Campus Champion Action Plan:** <br>
 | DAYS 1–30 — Immediate actions (executable this week with existing resources): Action 1: , <br> Action 2: ,  Collaborator (named person): , Resource needed: ,  Barrier + Response: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| Action 1: Organize module notes and readings for reference during this 90-day plan execution. |
+| Action 2: Organize module notes and readings for reference during this 90-day plan execution. |
 
 | DAYS 31–60 — Collaborative actions (require coordination with others): Action 1: , Action 2: , <br> Collaborator (named person): , Resource needed: ,  Barrier + Response: |
 | :-- |
