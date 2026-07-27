@@ -361,8 +361,8 @@ version you could say in 30 seconds to a provost in an elevator.
 
 | CONCEPT MAP REVISION NOTES — list the 5+ new nodes added and 3+ annotated <br> connections: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| 7 new nodes (needed 5+) · 3 annotated connections (needed 3+) · 3 new technical→governance connections (needed 2+). |
+| **NEW NODES (Modules 2–6):** <br> 1. **Hallucination** — generated content that is nonsensical or unfaithful to the provided source content [Ji et al., 2023, p.248:3]. <br> 2. **Stochastic Parrot** — an LM haphazardly stitches linguistic forms by probability, without reference to meaning [Bender et al., 2021, p.617]. <br> 3. **Chain-of-Thought** — a series of intermediate natural-language reasoning steps that elicit reasoning in LLMs [Wei et al., 2022, p.1]. <br> 4. **Jagged Technological Frontier** — uneven AI capability boundary; inside it AI lifts knowledge work (+12.2% tasks, 25.1% faster), outside it degrades quality [Dell'Acqua et al., 2023, p.1]. <br> 5. **NIST AI RMF** — voluntary framework to help organizations manage AI risk and promote trustworthy AI [NIST, 2023, p.2]. <br> 6. **Fairness Framework** — statistical non-discrimination criteria: independence, separation, sufficiency [Barocas, Hardt & Narayanan]. <br> 7. **Community of Practice** — group deepening shared expertise through regular interaction; 7 design principles [Wenger, McDermott & Snyder, 2002]. |
+| **ANNOTATED EXISTING CONNECTIONS (evidence added):** <br> A. **Foundational Model → LLM** — an LM stitches linguistic forms by probability "without any reference to meaning," a stochastic parrot [Bender et al., 2021, p.617]. <br> B. **Foundational Model → GenAI** — generative AI raises worker productivity: time −0.8 SD, quality +0.4 SD, and narrows inequality [Noy & Zhang, 2023, p.1]. <br> C. **ML → AI** — ML automates high-stakes institutional decisions, making non-discrimination criteria necessary [Barocas, Hardt & Narayanan]. |
+| **NEW TECHNICAL → ETHICS/GOVERNANCE CONNECTIONS (dashed):** <br> • **AI → NIST AI RMF** ("governed by") — Module 1 technical root to Module 5 governance. <br> • **ML → Fairness Framework** ("evaluated by") — Module 2 technique to Module 4 ethics. <br> • **LLM → Stochastic Parrot** ("critiqued as") — Module 2 model class to Module 4 ethical critique. |
+| **NOTE:** Nodes color-coded — blue = technical behavior, red = ethical critique, green = governance/practice. Also linked each new node into its branch (LLM→Hallucination/Chain-of-Thought; GenAI→Jagged Frontier; AI→Community of Practice). |
