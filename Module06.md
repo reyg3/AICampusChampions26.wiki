@@ -208,8 +208,8 @@ version you could say in 30 seconds to a provost in an elevator.
 | SECTION 7 — ROLLOUT: FIRST THREE STEPS Step 1: What,  Who, Resource needed, By <br> when:,  Step 2: What, Who, Resource needed, By when:,  Step 3: What, Who, Resource needed, <br> By when: |
 | :-- |
 | Derive an expert reviewer persona using AI: This is built by me using approved resources such as the universities GenAI platform or AWS Bedrock resources. The process for building this persona will include equitable and ethical safeguards to ensure there is minimal to no bias towards project types or students. This is built before the start of the fall semester when the project begin. |
-| Provide relevant training data: Aggregate past grades/scores, student majors participating on the project, presentation material, and cretiques recieved across various projects to use as training data. This will help develop baseline model functionality using historic data from projects of a similar type and theme (technology focused). This step is performed after the initial persona build. |
-| Testing: Similar to the way machine learning models operate, I’d like to spend the next fall and spring inputing data as training and validation data in an effort to help the model make more valid and meaningful recommendations. For example, if a particular focus area is recommended for the project and it’s shown to have an overall positive impact in grade, then those recommendations should be made if the model determines those are not present in the project. This type of training and rework would need to take place during a project and it’s various evaluation milestones. |
+| Provide relevant training data: Aggregate past grades/scores, student majors participating on the project, presentation material, and critiques received across various projects to use as training data. This will help develop baseline model functionality using historic data from projects of a similar type and theme (technology focused). This step is performed after the initial persona build. |
+| Testing: Similar to the way machine learning models operate, I’d like to spend the next fall and spring inputting data as training and validation data in an effort to help the model make more valid and meaningful recommendations. For example, if a particular focus area is recommended for the project and it’s shown to have an overall positive impact in grade, then those recommendations should be made if the model determines those are not present in the project. This type of training and rework would need to take place during a project and it’s various evaluation milestones. |
 
 | 30-SECOND ELEVATOR PITCH (50 words max — write it last): |
 | :-- |
@@ -337,27 +337,27 @@ version you could say in 30 seconds to a provost in an elevator.
 | DAYS 1–30 — Immediate actions (executable this week with existing resources): Action 1: , <br> Action 2: ,  Collaborator (named person): , Resource needed: ,  Barrier + Response: |
 | :-- |
 | Action 1: Organize module notes and readings for reference during this 90-day plan execution. |
-| Action 2: Architect technical plan using Claude to develop technical documentation to digitize historic writren records. |
+| Action 2: Architect technical plan using Claude to develop technical documentation to digitize historic written records. |
 | Collaborator(s): Elise Gornish |
-| Barrier + Response: There are a number of historic written records location on Tumamoc. These will need to be digitized to be fed into the techical solution to digitize them. In response to this work, a student employee will be used to scan documents using a pre-defined set of scanning proceedures to ensure consistency in scanning process. |
+| Barrier + Response: There are a number of historic written records location on Tumamoc. These will need to be digitized to be fed into the technical solution to digitize them. In response to this work, a student employee will be used to scan documents using a pre-defined set of scanning procedures to ensure consistency in scanning process. |
 
 | DAYS 31–60 — Collaborative actions (require coordination with others): Action 1: , Action 2: , <br> Collaborator (named person): , Resource needed: ,  Barrier + Response: |
 | :-- |
-| Action 1: Begin programatic implementation of AI assist tool build to process sample thermograph/historic record data.
+| Action 1: Begin programmatic implementation of AI assist tool build to process sample thermograph/historic record data.
 | Action 2: Begin scanning of historic records in a standardized and consistent format since consistency will be key especially when using vison models like OpenCV. |
 | Collaborator(s): Elise Gornish + Student employee|
-| Barrier + Response: I foresee comlications in the model development process and processing of sample historic data. With consistency in scanning, I can direct our solution to look within a specific area of the scan to gather relevant data. This can be done by indicating are by pixel dimmensions.|
+| Barrier + Response: I foresee complications in the model development process and processing of sample historic data. With consistency in scanning, I can direct our solution to look within a specific area of the scan to gather relevant data. This can be done by indicating are by pixel dimensions.|
 
 | DAYS 61–90 — Building actions (depend on Days 1–60 outcomes): Action 1: , Action 2: , <br> Collaborator (named person): , Resource needed: , Barrier + Response: |
 | :-- |
 | Action 1: Create central image repository and categorize images by record type and year. |
 | Action 2: Feed the AI driven solution with sample data and assess changes necessary to increase accuracy of hand-written records. |
 | Collaborator(s): Student employee scanning thermographs/hand-written data. |
-| Barrier + Response: Lack of accuracy in OpenCV’s capabilities to gather readings. This will just require adjustments to OpenCV’s configuration and pixel dimmensional area provided to the system. |
+| Barrier + Response: Lack of accuracy in OpenCV’s capabilities to gather readings. This will just require adjustments to OpenCV’s configuration and pixel dimensional area provided to the system. |
 
 | ONE SENTENCE describing what you will have created, changed, or established by Day 90: |
 | :-- |
-| In addition to building an AI assisted solution for digitizing historic records, I hope to have a foudnational framework for implementing AI in future technical projects using the historic record digitization project as an example of its implementation. |
+| In addition to building an AI assisted solution for digitizing historic records, I hope to have a foundational framework for implementing AI in future technical projects using the historic record digitization project as an example of its implementation. |
 
 | CONCEPT MAP REVISION NOTES — list the 5+ new nodes added and 3+ annotated <br> connections: |
 | :-- |
