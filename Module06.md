@@ -278,43 +278,30 @@ version you could say in 30 seconds to a provost in an elevator.
 8. Write one genuine open question for your peer — something you do not understand about the design or a risk you perceive that is not addressed.
 9. Post your feedback before the synchronous session. Your peer will bring your feedback to the design studio.
 
-**Peer Review Form — Reviewer name: ___ Initiative reviewed (title): ___** <br>
-| DIMENSION 1 — PROBLEM CLARITY Score (1–5): ___.  Evidence from the canvas (specific <br> quote or reference): Concrete suggestion for improvement: |
+**Peer Review Form — Reviewer name: <u>Rey Granillo</u> Initiative reviewed (title): <u>Jonathan Tullis</u>** <br>
+| DIMENSION 1 — PROBLEM CLARITY Score (1–5): **5**.  Evidence from the canvas (specific <br> quote or reference): Concrete suggestion for improvement: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| **Evidence:** The statement names a specific unit (Educational Psychology), specific artifacts (theses, comprehensive exams, reports, dissertations), and a specific consequence ("inconsistent expectations, inequitable evaluation, and uncertainty during high-stakes academic milestones"), making the problem immediately recognizable to its faculty-and-student audience. |
+| **Suggestion:** Add a concrete measure of scale — e.g., the approximate number of graduate students and faculty committees affected each year — so a reader can gauge the initiative's size alongside its clarity. |
 
-
-| DIMENSION 2 — EVIDENCE-DESIGN ALIGNMENT Score (1–5): ___. Evidence from the canvas: <br> Concrete suggestion (which workshop reading or finding could strengthen this section): |
+| DIMENSION 2 — EVIDENCE-DESIGN ALIGNMENT Score (1–5): **3**. Evidence from the canvas: <br> Concrete suggestion (which workshop reading or finding could strengthen this section): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| **Evidence:** The safeguards are sound and clearly echo Module 5 disclosure work — tiered disclosure of which tool, how it was used, and any substantive contribution, plus IRB/FERPA/HIPAA data limits and a distinction between acceptable support and work that must demonstrate the student's own scholarship — but no workshop reading is cited. |
+| **Suggestion:** Ground the "overreliance undermines learning" risk in Krathwohl's (2002) revised Bloom's taxonomy by naming which cognitive levels each milestone must assess independently, and cite the NIST AI RMF (2023) or the Module 5 guideline to anchor the disclosure and data-privacy safeguards in named evidence. |
 
-| DIMENSION 3 — EQUITY TREATMENT Score (1–5): ___.  Evidence from the canvas: Concrete <br> suggestion (which population or equity dimension is under-addressed): |
+| DIMENSION 3 — EQUITY TREATMENT Score (1–5): **5**.  Evidence from the canvas: Concrete <br> suggestion (which population or equity dimension is under-addressed): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| **Evidence:** Three specific populations are named — students with limited prior AI experience (including those returning after time away), multilingual/international students, and students without access to paid tools — each paired with a concrete adjustment, and the multilingual case thoughtfully separates language editing from intellectual contribution. |
+| **Suggestion:** Consider adding the documented risk that AI-writing detectors disproportionately flag non-native English writers (a fairness concern connecting to Barocas, Hardt & Narayanan) and name an adjustment, since the design leans on disclosure but doesn't address biased suspicion of undisclosed use. |
 
-| DIMENSION 4 — FEASIBILITY Score (1–5): ___.  Evidence from the canvas (specific step you <br> are evaluating): Concrete suggestion (what resource or dependency is missing): |
+| DIMENSION 4 — FEASIBILITY Score (1–5): **4**.  Evidence from the canvas (specific step you <br> are evaluating): Concrete suggestion (what resource or dependency is missing): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| **Evidence:** The three steps are concrete and executable with existing resources — a named lead (Jonathan Tullis), existing UA guidance and peer-institution examples, and regular faculty-meeting time — routed through existing governance (the Graduate Committee) with no new permissions required. |
+| **Suggestion:** The dependency most at risk is achieving faculty consensus within Months 1–2 given the "substantial variation in experience and acceptance" noted in Section 2; clarify who holds authority to formally adopt the guidelines if consensus stalls, and consider a fallback (e.g., provisional adoption) to protect the end-of-Fall timeline. |
 
 | OPEN QUESTION for your peer (something you genuinely do not understand or a risk you <br> perceive): |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-
+| The whole system relies on honest self-disclosure, and oral-exam questioning only covers some milestones — not reports or other written submissions. How will the department respond to work where AI use is suspected but not disclosed, given that AI-detection tools are unreliable? Who owns that decision? |
 
 
 ### Task 4: 90-Day AI Campus Champion Action Plan + Concept Map Revision [30 min]
